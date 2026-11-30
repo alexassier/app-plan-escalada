@@ -290,7 +290,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · Volumen en vía",
+          "titulo": "Mar · Volumen en muro",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -302,22 +302,22 @@ window.PLAN = {
               "Hombros, muñecas y cadera"
             ],
             [
-              "Vías de calentamiento",
+              "Calentamiento en muro",
               "tec",
-              2,
-              "1 vía",
+              1,
+              "20 min",
               5,
-              "5 min",
-              "Dos grados por debajo de tu máximo"
+              null,
+              "Travesías y bloques fáciles subiendo de grado"
             ],
             [
-              "Pirámide a vista",
+              "Pirámide de bloques a vista",
               "res",
-              6,
-              "1 vía",
+              8,
+              "1 bloque",
               7,
-              "6 min",
-              "2 de 6a+, 2 de 6b+, 2 de 6c. Leer cada vía antes de subir"
+              "2 min",
+              "Kilter: 2 de 6A, 2 de 6A+, 2 de 6B, 2 de 6B+. Lee cada bloque antes de tocarlo"
             ],
             [
               "Escalada continua (ARCO)",
@@ -443,13 +443,13 @@ window.PLAN = {
               "Si suena el pie, repites"
             ],
             [
-              "Caídas controladas en vía",
+              "Lectura de bloques",
               "tec",
-              1,
-              "6 caídas",
               6,
-              null,
-              "De más fácil a más lejos del seguro"
+              "1 bloque",
+              7,
+              "3 min",
+              "Mira 1 min, memoriza los pasos y escálalo a vista"
             ],
             [
               "Front lever tuck",
@@ -495,6 +495,15 @@ window.PLAN = {
               7,
               null,
               "6a–6c a vista; 1 vía de 7a para trabajar movimientos"
+            ],
+            [
+              "Caídas controladas",
+              "roca",
+              1,
+              "6 caídas",
+              6,
+              null,
+              "En una vía desplomada y limpia: de cerca del seguro a más lejos"
             ],
             [
               "Anotar la jornada",
@@ -575,13 +584,13 @@ window.PLAN = {
               "Hombros, muñecas y cadera"
             ],
             [
-              "Vías de calentamiento",
+              "Calentamiento en muro",
               "tec",
-              2,
-              "1 vía",
+              1,
+              "20 min",
               5,
-              "5 min",
-              "Dos grados por debajo de tu máximo"
+              null,
+              "Travesías y bloques fáciles subiendo de grado"
             ],
             [
               "ARCO en muro de resina",
@@ -593,13 +602,13 @@ window.PLAN = {
               "Bombeo suave, nunca fuerte"
             ],
             [
-              "Vías encadenadas a vista",
+              "Circuitos a vista",
               "res",
               4,
-              "1 vía",
+              "20–25 movs",
               7,
               "5 min",
-              "6b+–6c"
+              "Enlaza 3–4 bloques fáciles sin bajar, en la Kilter grande"
             ],
             [
               "Frog pose",
@@ -732,13 +741,13 @@ window.PLAN = {
               "Volumen 6b–6c+ y pegues al 7a"
             ],
             [
-              "Si no vas a roca: vías de técnica",
+              "Si no vas a roca: bloques de técnica",
               "tec",
-              5,
-              "1 vía",
+              1,
+              "45 min",
               7,
-              "5 min",
-              "Una de placa, una de desplome, una de regletas"
+              null,
+              "Placa, desplome y regletas"
             ],
             [
               "Front lever tuck",
@@ -852,7 +861,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · Resistencia en vía",
+          "titulo": "Mar · Resistencia en muro",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -864,22 +873,22 @@ window.PLAN = {
               "Hombros, muñecas y cadera"
             ],
             [
-              "Vías de calentamiento",
+              "Calentamiento en muro",
               "tec",
-              2,
-              "1 vía",
+              1,
+              "20 min",
               5,
-              "5 min",
-              "Dos grados por debajo de tu máximo"
+              null,
+              "Travesías y bloques fáciles subiendo de grado"
             ],
             [
-              "Vía-descuelgue-vía",
+              "Doble circuito",
               "res",
               3,
-              "2 vías",
+              "2 × 25 movs",
               8,
               "8 min",
-              "6c+–7a sin descansar entre las dos"
+              "Circuito, 30 s colgado de buenas presas y otra vez; muro japonés 40°"
             ],
             [
               "ARCO",
@@ -1131,7 +1140,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · Intervalos en vía",
+          "titulo": "Mar · Intervalos en muro",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -1143,13 +1152,13 @@ window.PLAN = {
               "Hombros, muñecas y cadera"
             ],
             [
-              "Vías de calentamiento",
+              "Calentamiento en muro",
               "tec",
-              2,
-              "1 vía",
+              1,
+              "20 min",
               5,
-              "5 min",
-              "Dos grados por debajo de tu máximo"
+              null,
+              "Travesías y bloques fáciles subiendo de grado"
             ],
             [
               "Intervalos en muro japonés 40°",
@@ -1161,13 +1170,13 @@ window.PLAN = {
               "Bloque de 6 series, repetir 2 veces con 8 min"
             ],
             [
-              "Vía al límite",
+              "Circuito largo al límite",
               "res",
               3,
-              "1 vía",
+              "30–35 movs",
               9,
               "10 min",
-              "7a–7a+ del roco"
+              "Kilter grande o muro de resina 30°"
             ]
           ]
         },
@@ -1407,13 +1416,13 @@ window.PLAN = {
               "Hombros, muñecas y cadera"
             ],
             [
-              "Vías de calentamiento",
+              "Calentamiento en muro",
               "tec",
-              2,
-              "1 vía",
+              1,
+              "20 min",
               5,
-              "5 min",
-              "Dos grados por debajo de tu máximo"
+              null,
+              "Travesías y bloques fáciles subiendo de grado"
             ],
             [
               "Simular el proyecto",
@@ -1636,13 +1645,13 @@ window.PLAN = {
               "Hombros, muñecas y cadera"
             ],
             [
-              "Vías de calentamiento",
+              "Calentamiento en muro",
               "tec",
-              2,
-              "1 vía",
+              1,
+              "20 min",
               5,
-              "5 min",
-              "Dos grados por debajo de tu máximo"
+              null,
+              "Travesías y bloques fáciles subiendo de grado"
             ],
             [
               "Simular el proyecto",
@@ -1852,7 +1861,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · Volumen en vía",
+          "titulo": "Mar · Volumen en muro",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -1864,22 +1873,22 @@ window.PLAN = {
               "Hombros, muñecas y cadera"
             ],
             [
-              "Vías de calentamiento",
+              "Calentamiento en muro",
               "tec",
-              2,
-              "1 vía",
+              1,
+              "20 min",
               5,
-              "5 min",
-              "Dos grados por debajo de tu máximo"
+              null,
+              "Travesías y bloques fáciles subiendo de grado"
             ],
             [
-              "Vías a vista",
+              "Circuitos a vista",
               "res",
-              6,
-              "1 vía",
+              4,
+              "25 movs",
               7,
               "5 min",
-              "6c–7a"
+              "Que te los marque un compañero"
             ],
             [
               "Frog pose",
@@ -2012,12 +2021,11 @@ window.PLAN = {
               "Por la mañana temprano, que ya hace calor"
             ],
             [
-              "Si no vas a roca: vías de técnica",
+              "Si no vas a roca: bloques de técnica",
               "tec",
-              5,
-              "1 vía",
-              7,
-              "5 min"
+              1,
+              "45 min",
+              7
             ]
           ]
         },
@@ -2117,22 +2125,22 @@ window.PLAN = {
               "Hombros, muñecas y cadera"
             ],
             [
-              "Vías de calentamiento",
+              "Calentamiento en muro",
               "tec",
-              2,
-              "1 vía",
+              1,
+              "20 min",
               5,
-              "5 min",
-              "Dos grados por debajo de tu máximo"
+              null,
+              "Travesías y bloques fáciles subiendo de grado"
             ],
             [
-              "Vía-descuelgue-vía",
+              "Doble circuito",
               "res",
               2,
-              "2 vías",
+              "2 × 25 movs",
               8,
               "8 min",
-              "7a–7a+"
+              "Muro japonés 40°"
             ],
             [
               "Frog pose",
@@ -2394,13 +2402,13 @@ window.PLAN = {
               "Hombros, muñecas y cadera"
             ],
             [
-              "Vías de calentamiento",
+              "Calentamiento en muro",
               "tec",
-              2,
-              "1 vía",
+              1,
+              "20 min",
               5,
-              "5 min",
-              "Dos grados por debajo de tu máximo"
+              null,
+              "Travesías y bloques fáciles subiendo de grado"
             ],
             [
               "4×4 en Kilter",
@@ -2644,7 +2652,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · ARCO y vías",
+          "titulo": "Mar · ARCO y circuitos",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -2656,13 +2664,13 @@ window.PLAN = {
               "Hombros, muñecas y cadera"
             ],
             [
-              "Vías de calentamiento",
+              "Calentamiento en muro",
               "tec",
-              2,
-              "1 vía",
+              1,
+              "20 min",
               5,
-              "5 min",
-              "Dos grados por debajo de tu máximo"
+              null,
+              "Travesías y bloques fáciles subiendo de grado"
             ],
             [
               "ARCO en muro japonés 40°",
@@ -2674,10 +2682,10 @@ window.PLAN = {
               "Presas buenas, movimiento continuo"
             ],
             [
-              "Vías de 7a seguidas",
+              "Circuitos de 30 movimientos",
               "res",
               3,
-              "1 vía",
+              "30 movs",
               8,
               "5 min"
             ]
@@ -2787,7 +2795,7 @@ window.PLAN = {
               "Volumen en 7a–7b"
             ],
             [
-              "Si no vas a roca: intervalos en vía",
+              "Si no vas a roca: intervalos en muro japonés",
               "res",
               6,
               "1 min on / 1 min off",
@@ -2892,13 +2900,13 @@ window.PLAN = {
               "Hombros, muñecas y cadera"
             ],
             [
-              "Vías de calentamiento",
+              "Calentamiento en muro",
               "tec",
-              2,
-              "1 vía",
+              1,
+              "20 min",
               5,
-              "5 min",
-              "Dos grados por debajo de tu máximo"
+              null,
+              "Travesías y bloques fáciles subiendo de grado"
             ],
             [
               "Circuito de 40–60 movimientos",
@@ -3118,13 +3126,13 @@ window.PLAN = {
               "Hombros, muñecas y cadera"
             ],
             [
-              "Vías de calentamiento",
+              "Calentamiento en muro",
               "tec",
-              2,
-              "1 vía",
+              1,
+              "20 min",
               5,
-              "5 min",
-              "Dos grados por debajo de tu máximo"
+              null,
+              "Travesías y bloques fáciles subiendo de grado"
             ],
             [
               "Circuito largo en desplome",
@@ -3335,13 +3343,13 @@ window.PLAN = {
               "Hombros, muñecas y cadera"
             ],
             [
-              "Vías de calentamiento",
+              "Calentamiento en muro",
               "tec",
-              2,
-              "1 vía",
+              1,
+              "20 min",
               5,
-              "5 min",
-              "Dos grados por debajo de tu máximo"
+              null,
+              "Travesías y bloques fáciles subiendo de grado"
             ],
             [
               "Circuito largo en desplome",
@@ -3552,13 +3560,13 @@ window.PLAN = {
               "Hombros, muñecas y cadera"
             ],
             [
-              "Vías de calentamiento",
+              "Calentamiento en muro",
               "tec",
-              2,
-              "1 vía",
+              1,
+              "20 min",
               5,
-              "5 min",
-              "Dos grados por debajo de tu máximo"
+              null,
+              "Travesías y bloques fáciles subiendo de grado"
             ],
             [
               "Circuito largo en desplome",
