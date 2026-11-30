@@ -291,7 +291,7 @@ window.PLAN = {
               "40 min",
               7,
               null,
-              "6B–6C de estilos variados, cada bloque en 1–2 pegues"
+              "Kilter normal. 6B–6C de estilos variados, cada bloque en 1–2 pegues"
             ],
             [
               "Hollow body",
@@ -331,7 +331,7 @@ window.PLAN = {
               "1 bloque",
               7,
               "2 min",
-              "Kilter: 2 de 6A, 2 de 6A+, 2 de 6B, 2 de 6B+. Lee cada bloque antes de tocarlo"
+              "Kilter normal: 2 de 6A, 2 de 6A+, 2 de 6B, 2 de 6B+. Lee cada bloque antes de tocarlo"
             ],
             [
               "Escalada continua (ARCO)",
@@ -381,7 +381,7 @@ window.PLAN = {
               "1 bloque",
               7,
               "3 min",
-              "Mira 1 min, memoriza los pasos y escálalo a vista"
+              "Kilter normal o grande. Mira 1 min, memoriza los pasos y escálalo a vista"
             ],
             [
               "Front lever tuck",
@@ -587,7 +587,7 @@ window.PLAN = {
               "45 min",
               8,
               null,
-              "3 bloques de 6C+–7A, descansa 3 min entre pegues"
+              "Homewall: 3 bloques de 6C+–7A, 3 min entre pegues"
             ],
             [
               "Elevación de piernas en barra",
@@ -884,13 +884,13 @@ window.PLAN = {
               "Medio arqueo, ≈90 % del lastre máximo de tu test"
             ],
             [
-              "Boulder al límite en Kilter 40°",
+              "Boulder al límite en Kilter Homewall",
               "trac",
               1,
               "45 min",
               9,
               null,
-              "7A–7A+, 4 min entre pegues"
+              "7A–7A+, 4 min entre pegues. Homewall: máx. 1–2 sesiones duras por semana"
             ],
             [
               "Dragon flag negativo",
@@ -1191,7 +1191,7 @@ window.PLAN = {
               "4 bloques",
               8,
               "4 min",
-              "Bloques de 6B+–6C, sin descanso dentro de la serie"
+              "Kilter normal o grande. Bloques de 6B+–6C, sin descanso dentro de la serie"
             ]
           ]
         },
@@ -1469,7 +1469,7 @@ window.PLAN = {
               "30 min",
               9,
               null,
-              "Calidad, no cantidad"
+              "Homewall o la tabla que se parezca a tu proyecto. Calidad, no cantidad"
             ]
           ]
         },
@@ -1712,7 +1712,7 @@ window.PLAN = {
               "30 min",
               9,
               null,
-              "Calidad, no cantidad"
+              "Homewall o la tabla que se parezca a tu proyecto. Calidad, no cantidad"
             ]
           ]
         },
@@ -1986,7 +1986,7 @@ window.PLAN = {
               "25 movs",
               7,
               "5 min",
-              "Que te los marque un compañero"
+              "Kilter grande. Que te los marque un compañero"
             ],
             [
               "Frog pose",
@@ -2214,13 +2214,13 @@ window.PLAN = {
               "3 min"
             ],
             [
-              "Boulder al límite en Kilter 45–50°",
+              "Boulder al límite en Kilter Homewall",
               "trac",
               1,
               "45 min",
               9,
               null,
-              "7A+–7B"
+              "7A+–7B. Homewall: máx. 1–2 sesiones duras por semana"
             ]
           ]
         },
@@ -2300,7 +2300,8 @@ window.PLAN = {
               5,
               "3 intentos",
               8,
-              "3 min"
+              "3 min",
+              "Kilter normal o grande"
             ],
             [
               "Dominada a un brazo asistida",
@@ -2496,7 +2497,7 @@ window.PLAN = {
               "3 intentos",
               9,
               "3 min",
-              "Pasos dinámicos con pies a regletas; sin campus"
+              "Kilter normal o grande. Pasos dinámicos con pies; sin campus"
             ],
             [
               "Suspensiones máximas 15 mm",
@@ -2511,7 +2512,9 @@ window.PLAN = {
               "trac",
               1,
               "30 min",
-              9
+              9,
+              null,
+              "Homewall"
             ]
           ]
         },
@@ -2543,7 +2546,7 @@ window.PLAN = {
               "4 bloques",
               8,
               "4 min",
-              "6C–6C+"
+              "Kilter normal o grande. 6C–6C+"
             ],
             [
               "Frog pose",
@@ -2592,7 +2595,7 @@ window.PLAN = {
               "45 min",
               10,
               null,
-              "Kilter o muro japonés"
+              "Homewall para regletas o muro japonés para desplome"
             ],
             [
               "Dragon flag",
@@ -2787,7 +2790,9 @@ window.PLAN = {
               "tec",
               1,
               "30 min",
-              8
+              8,
+              null,
+              "Kilter normal"
             ]
           ]
         },
@@ -2827,7 +2832,8 @@ window.PLAN = {
               3,
               "30 movs",
               8,
-              "5 min"
+              "5 min",
+              "Kilter grande"
             ]
           ]
         },
@@ -3037,7 +3043,7 @@ window.PLAN = {
               "30 min",
               9,
               null,
-              "Copia en Kilter los movimientos más duros del 8a"
+              "Copia los pasos duros del 8a en la Kilter que más se parezca: grande si son pasos largos, Homewall si son regletas"
             ]
           ]
         },
@@ -3277,7 +3283,9 @@ window.PLAN = {
               "trac",
               1,
               "25 min",
-              9
+              9,
+              null,
+              "En la Kilter que más se parezca a tu 8a"
             ]
           ]
         },
@@ -3508,7 +3516,9 @@ window.PLAN = {
               "trac",
               1,
               "25 min",
-              9
+              9,
+              null,
+              "En la Kilter que más se parezca a tu 8a"
             ]
           ]
         },
@@ -3739,7 +3749,9 @@ window.PLAN = {
               "trac",
               1,
               "25 min",
-              9
+              9,
+              null,
+              "En la Kilter que más se parezca a tu 8a"
             ]
           ]
         },
