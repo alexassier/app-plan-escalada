@@ -15,20 +15,20 @@ window.PLAN = {
   "inicio": "2026-12-07",
   "atleta": {
     "altura": {
-      "valor": 178,
+      "valor": null,
       "unidad": "cm"
     },
     "peso": {
-      "antes": 70.5,
-      "ahora": 69.8,
+      "antes": null,
+      "ahora": null,
       "unidad": "kg"
     },
     "grado": {
       "boulder": "7A",
       "via": "6c+"
     },
-    "fechaAntes": "2026-07-20",
-    "fechaAhora": "2026-10-26"
+    "fechaAntes": null,
+    "fechaAhora": null
   },
   "tests": [
     {
@@ -36,14 +36,14 @@ window.PLAN = {
       "items": [
         {
           "nombre": "Flexión de hombro",
-          "antes": "D",
-          "ahora": "C",
+          "antes": null,
+          "ahora": null,
           "mejor": "letra"
         },
         {
           "nombre": "Flexibilidad lateral",
-          "antes": 186,
-          "ahora": 191,
+          "antes": null,
+          "ahora": null,
           "unidad": "cm",
           "mejor": "sube"
         },
@@ -51,12 +51,12 @@ window.PLAN = {
           "nombre": "Flexión de cadera",
           "lados": {
             "izq": [
-              128,
-              133
+              null,
+              null
             ],
             "dcha": [
-              126,
-              130
+              null,
+              null
             ]
           },
           "unidad": "cm",
@@ -64,20 +64,20 @@ window.PLAN = {
         },
         {
           "nombre": "Flexibilidad frontal",
-          "antes": "D",
-          "ahora": "D",
+          "antes": null,
+          "ahora": null,
           "mejor": "letra"
         },
         {
           "nombre": "Movilidad de tobillo",
           "lados": {
             "izq": [
-              14,
-              16
+              null,
+              null
             ],
             "dcha": [
-              15,
-              15
+              null,
+              null
             ]
           },
           "unidad": "cm",
@@ -87,12 +87,12 @@ window.PLAN = {
           "nombre": "Hombro en rotación",
           "lados": {
             "izq": [
-              "C",
-              "C"
+              null,
+              null
             ],
             "dcha": [
-              "D",
-              "C"
+              null,
+              null
             ]
           },
           "mejor": "letra"
@@ -104,35 +104,35 @@ window.PLAN = {
       "items": [
         {
           "nombre": "Dominada 1RM (lastre)",
-          "antes": 22,
-          "ahora": 28,
+          "antes": null,
+          "ahora": null,
           "unidad": "kg",
           "mejor": "sube"
         },
         {
           "nombre": "Suspensión 20 mm 10 s (lastre)",
-          "antes": 12,
-          "ahora": 17,
+          "antes": null,
+          "ahora": null,
           "unidad": "kg",
           "mejor": "sube"
         },
         {
           "nombre": "Bloqueo a 90°",
-          "antes": 18,
-          "ahora": 16,
+          "antes": null,
+          "ahora": null,
           "unidad": "s",
           "mejor": "sube"
         },
         {
           "nombre": "Fuerza escapular",
-          "antes": "C",
-          "ahora": "B",
+          "antes": null,
+          "ahora": null,
           "mejor": "letra"
         },
         {
           "nombre": "Front lever",
-          "antes": "D",
-          "ahora": "C",
+          "antes": null,
+          "ahora": null,
           "mejor": "letra"
         }
       ]
@@ -142,22 +142,22 @@ window.PLAN = {
       "items": [
         {
           "nombre": "Suspensiones 7/3 al 60 %",
-          "antes": 84,
-          "ahora": 105,
+          "antes": null,
+          "ahora": null,
           "unidad": "s",
           "mejor": "sube"
         },
         {
           "nombre": "Dominadas máximas",
-          "antes": 16,
-          "ahora": 19,
+          "antes": null,
+          "ahora": null,
           "unidad": "reps",
           "mejor": "sube"
         },
         {
           "nombre": "Plancha frontal",
-          "antes": 150,
-          "ahora": 180,
+          "antes": null,
+          "ahora": null,
           "unidad": "s",
           "mejor": "sube"
         },
@@ -165,12 +165,12 @@ window.PLAN = {
           "nombre": "Plancha lateral",
           "lados": {
             "izq": [
-              95,
-              110
+              null,
+              null
             ],
             "dcha": [
-              100,
-              105
+              null,
+              null
             ]
           },
           "unidad": "s",
@@ -178,15 +178,15 @@ window.PLAN = {
         },
         {
           "nombre": "Hollow body",
-          "antes": 60,
-          "ahora": 55,
+          "antes": null,
+          "ahora": null,
           "unidad": "s",
           "mejor": "sube"
         },
         {
           "nombre": "Flexiones en 60 s",
-          "antes": 41,
-          "ahora": 44,
+          "antes": null,
+          "ahora": null,
           "unidad": "reps",
           "mejor": "sube"
         }
@@ -238,7 +238,7 @@ window.PLAN = {
   "mesociclos": [
     {
       "nombre": "Transición y técnica",
-      "objetivo": "Escalar mucho y fácil, pies precisos y perder el miedo a caer. Hito: 6c a vista y primer 7a trabajado.",
+      "objetivo": "Semana 1 (7–13 dic): haz todos los tests de la web, que de ellos salen los lastres del año. Después, escalar mucho y fácil, pies precisos y perder el miedo a caer. Hito: 6c a vista y primer 7a trabajado.",
       "dias": [
         {
           "titulo": "Lun · Dedos y bloque",
@@ -268,7 +268,7 @@ window.PLAN = {
               "10 s",
               7,
               "2 min",
-              "Sin lastre o +5 kg"
+              "Sin lastre; si es muy fácil, añade poco peso hasta RPE 7"
             ],
             [
               "Bloque técnico en Kilter",
@@ -541,7 +541,7 @@ window.PLAN = {
               "10 s",
               7,
               "2 min",
-              "+8 a +10 kg"
+              "Lastre que te deje 10 s a RPE 7 (≈75 % del máximo de tu test)"
             ],
             [
               "Boulder a proyecto en Kilter",
@@ -800,7 +800,7 @@ window.PLAN = {
     },
     {
       "nombre": "Fuerza de dedos",
-      "objetivo": "Subir el lastre en suspensiones y apretar bloques duros. Hito: +22 kg en 20 mm y bloques de 7A+.",
+      "objetivo": "Subir el lastre en suspensiones y apretar bloques duros. Hito: subir un 10 % el lastre del test de diciembre y bloques de 7A+.",
       "dias": [
         {
           "titulo": "Lun · Dedos máximos",
@@ -830,7 +830,7 @@ window.PLAN = {
               "10 s",
               9,
               "3 min",
-              "Medio arqueo, +18 a +22 kg"
+              "Medio arqueo, ≈90 % del lastre máximo de tu test"
             ],
             [
               "Boulder al límite en Kilter 40°",
@@ -994,7 +994,7 @@ window.PLAN = {
               "4",
               8,
               "3 min",
-              "+25 a +30 kg"
+              "≈85 % de tu dominada máxima del test"
             ]
           ]
         },
@@ -2062,7 +2062,7 @@ window.PLAN = {
     },
     {
       "nombre": "Fuerza máxima II",
-      "objetivo": "Segundo bloque de fuerza, más alto que en febrero. Hito: +26 kg en 20 mm y bloques de 7B.",
+      "objetivo": "Segundo bloque de fuerza, más alto que en febrero. Hito: superar el lastre del test de mayo y bloques de 7B.",
       "dias": [
         {
           "titulo": "Lun · Dedos máximos",
@@ -2240,7 +2240,7 @@ window.PLAN = {
               "3",
               9,
               "3 min",
-              "+30 a +35 kg"
+              "≈90 % de tu dominada máxima del test de mayo"
             ]
           ]
         },
