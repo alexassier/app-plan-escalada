@@ -2343,7 +2343,7 @@ window.PLAN = {
       "objetivo": "Movimientos explosivos para los pasos clave del 8a. Hito: 7B en bloque.",
       "dias": [
         {
-          "titulo": "Lun · Campus y dedos",
+          "titulo": "Lun · Potencia y dedos",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -2364,13 +2364,13 @@ window.PLAN = {
               "Suspensiones suaves y bloques fáciles subiendo de grado"
             ],
             [
-              "Campus 1-3-5",
+              "Movimientos potentes en Kilter",
               "dedos",
               5,
-              "1 subida",
+              "3 intentos",
               9,
               "3 min",
-              "Solo sin molestias en dedos"
+              "Pasos dinámicos con pies a regletas; sin campus"
             ],
             [
               "Suspensiones máximas 15 mm",
