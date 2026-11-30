@@ -241,7 +241,21 @@ window.PLAN = {
       "objetivo": "Semana 1 (7–13 dic): haz todos los tests de la web, que de ellos salen los lastres del año. Después, escalar mucho y fácil, pies precisos y perder el miedo a caer. Hito: 6c a vista y primer 7a trabajado.",
       "dias": [
         {
-          "titulo": "Lun · Dedos y bloque",
+          "titulo": "Lun · Descanso",
+          "ejercicios": [
+            [
+              "Descanso o movilidad suave",
+              "mov",
+              1,
+              "Libre",
+              null,
+              null,
+              "Recuperar del domingo en roca"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Dedos y bloque",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -290,7 +304,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · Volumen en muro",
+          "titulo": "Mié · Volumen en muro",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -331,7 +345,65 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mié · Gimnasio y prevención",
+          "titulo": "Jue · Técnica en desplome (o roca)",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Pies silenciosos en muro 30°",
+              "tec",
+              4,
+              "1 bloque",
+              6,
+              "2 min",
+              "Si suena el pie, repites"
+            ],
+            [
+              "Lectura de bloques",
+              "tec",
+              6,
+              "1 bloque",
+              7,
+              "3 min",
+              "Mira 1 min, memoriza los pasos y escálalo a vista"
+            ],
+            [
+              "Front lever tuck",
+              "core",
+              4,
+              "10 s",
+              7,
+              "2 min"
+            ],
+            [
+              "Si vas a roca",
+              "roca",
+              1,
+              "Libre",
+              null,
+              null,
+              "Cambia este día por roca: volumen de 6b–6c"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Gimnasio y prevención",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -413,65 +485,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Jue · Técnica en desplome (o roca)",
-          "ejercicios": [
-            [
-              "Rutina de movilidad",
-              "mov",
-              1,
-              "10 min",
-              null,
-              null,
-              "Hombros, muñecas y cadera"
-            ],
-            [
-              "Calentamiento progresivo",
-              "tec",
-              1,
-              "20 min",
-              5,
-              null,
-              "Suspensiones suaves y bloques fáciles subiendo de grado"
-            ],
-            [
-              "Pies silenciosos en muro 30°",
-              "tec",
-              4,
-              "1 bloque",
-              6,
-              "2 min",
-              "Si suena el pie, repites"
-            ],
-            [
-              "Lectura de bloques",
-              "tec",
-              6,
-              "1 bloque",
-              7,
-              "3 min",
-              "Mira 1 min, memoriza los pasos y escálalo a vista"
-            ],
-            [
-              "Front lever tuck",
-              "core",
-              4,
-              "10 s",
-              7,
-              "2 min"
-            ],
-            [
-              "Si vas a roca",
-              "roca",
-              1,
-              "Libre",
-              null,
-              null,
-              "Cambia este día por roca: volumen de 6b–6c"
-            ]
-          ]
-        },
-        {
-          "titulo": "Vie · Descanso",
+          "titulo": "Sáb · Descanso",
           "ejercicios": [
             [
               "Descanso total",
@@ -523,7 +537,21 @@ window.PLAN = {
       "objetivo": "Más metros por semana y antebrazos que recuperan rápido. Hito: encadenar tu primer 7a.",
       "dias": [
         {
-          "titulo": "Lun · Dedos y bloque",
+          "titulo": "Lun · Descanso",
+          "ejercicios": [
+            [
+              "Descanso o movilidad suave",
+              "mov",
+              1,
+              "Libre",
+              null,
+              null,
+              "Recuperar del domingo en roca"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Dedos y bloque",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -572,7 +600,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · Resistencia aeróbica",
+          "titulo": "Mié · Resistencia aeróbica",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -630,7 +658,47 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mié · Gimnasio y prevención",
+          "titulo": "Jue · Roca o técnica",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Roca entre semana",
+              "roca",
+              1,
+              "Libre",
+              null,
+              null,
+              "Volumen 6b–6c+ y pegues al 7a"
+            ],
+            [
+              "Si no vas a roca: bloques de técnica",
+              "tec",
+              1,
+              "45 min",
+              7,
+              null,
+              "Placa, desplome y regletas"
+            ],
+            [
+              "Front lever tuck",
+              "core",
+              4,
+              "12 s",
+              7,
+              "2 min"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Gimnasio y prevención",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -720,47 +788,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Jue · Roca o técnica",
-          "ejercicios": [
-            [
-              "Rutina de movilidad",
-              "mov",
-              1,
-              "10 min",
-              null,
-              null,
-              "Hombros, muñecas y cadera"
-            ],
-            [
-              "Roca entre semana",
-              "roca",
-              1,
-              "Libre",
-              null,
-              null,
-              "Volumen 6b–6c+ y pegues al 7a"
-            ],
-            [
-              "Si no vas a roca: bloques de técnica",
-              "tec",
-              1,
-              "45 min",
-              7,
-              null,
-              "Placa, desplome y regletas"
-            ],
-            [
-              "Front lever tuck",
-              "core",
-              4,
-              "12 s",
-              7,
-              "2 min"
-            ]
-          ]
-        },
-        {
-          "titulo": "Vie · Descanso",
+          "titulo": "Sáb · Descanso",
           "ejercicios": [
             [
               "Descanso total",
@@ -812,7 +840,21 @@ window.PLAN = {
       "objetivo": "Subir el lastre en suspensiones y apretar bloques duros. Hito: subir un 10 % el lastre del test de diciembre y bloques de 7A+.",
       "dias": [
         {
-          "titulo": "Lun · Dedos máximos",
+          "titulo": "Lun · Descanso",
+          "ejercicios": [
+            [
+              "Descanso o movilidad suave",
+              "mov",
+              1,
+              "Libre",
+              null,
+              null,
+              "Recuperar del domingo en roca"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Dedos máximos",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -861,7 +903,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · Resistencia en muro",
+          "titulo": "Mié · Resistencia en muro",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -917,7 +959,47 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mié · Gimnasio y prevención",
+          "titulo": "Jue · Roca o bloque técnico",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Roca entre semana",
+              "roca",
+              1,
+              "Libre",
+              null,
+              null,
+              "Pegues al proyecto de 7a+"
+            ],
+            [
+              "Si no vas a roca: muro simétrico 30°",
+              "tec",
+              1,
+              "40 min",
+              8,
+              null,
+              "Problemas de pies y bloqueos"
+            ],
+            [
+              "Front lever una pierna",
+              "core",
+              4,
+              "8 s",
+              8,
+              "2 min"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Gimnasio y prevención",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -1008,47 +1090,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Jue · Roca o bloque técnico",
-          "ejercicios": [
-            [
-              "Rutina de movilidad",
-              "mov",
-              1,
-              "10 min",
-              null,
-              null,
-              "Hombros, muñecas y cadera"
-            ],
-            [
-              "Roca entre semana",
-              "roca",
-              1,
-              "Libre",
-              null,
-              null,
-              "Pegues al proyecto de 7a+"
-            ],
-            [
-              "Si no vas a roca: muro simétrico 30°",
-              "tec",
-              1,
-              "40 min",
-              8,
-              null,
-              "Problemas de pies y bloqueos"
-            ],
-            [
-              "Front lever una pierna",
-              "core",
-              4,
-              "8 s",
-              8,
-              "2 min"
-            ]
-          ]
-        },
-        {
-          "titulo": "Vie · Descanso",
+          "titulo": "Sáb · Descanso",
           "ejercicios": [
             [
               "Descanso total",
@@ -1099,7 +1141,21 @@ window.PLAN = {
       "objetivo": "Aguantar muchos movimientos duros seguidos. Hito: 7a+ encadenado y 7a a vista.",
       "dias": [
         {
-          "titulo": "Lun · Dedos y 4×4",
+          "titulo": "Lun · Descanso",
+          "ejercicios": [
+            [
+              "Descanso o movilidad suave",
+              "mov",
+              1,
+              "Libre",
+              null,
+              null,
+              "Recuperar del domingo en roca"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Dedos y 4×4",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -1140,7 +1196,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · Intervalos en muro",
+          "titulo": "Mié · Intervalos en muro",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -1181,7 +1237,47 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mié · Gimnasio y prevención",
+          "titulo": "Jue · Roca o circuitos",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Roca entre semana",
+              "roca",
+              1,
+              "Libre",
+              null,
+              null,
+              "Proyecto 7a+ o 7b"
+            ],
+            [
+              "Si no vas a roca: circuito de 30 movimientos",
+              "res",
+              4,
+              "1 circuito",
+              8,
+              "5 min",
+              "Kilter grande o muro de resina 30°"
+            ],
+            [
+              "Toes to bar",
+              "core",
+              3,
+              "8",
+              8,
+              "60 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Gimnasio y prevención",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -1272,47 +1368,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Jue · Roca o circuitos",
-          "ejercicios": [
-            [
-              "Rutina de movilidad",
-              "mov",
-              1,
-              "10 min",
-              null,
-              null,
-              "Hombros, muñecas y cadera"
-            ],
-            [
-              "Roca entre semana",
-              "roca",
-              1,
-              "Libre",
-              null,
-              null,
-              "Proyecto 7a+ o 7b"
-            ],
-            [
-              "Si no vas a roca: circuito de 30 movimientos",
-              "res",
-              4,
-              "1 circuito",
-              8,
-              "5 min",
-              "Kilter grande o muro de resina 30°"
-            ],
-            [
-              "Toes to bar",
-              "core",
-              3,
-              "8",
-              8,
-              "60 s"
-            ]
-          ]
-        },
-        {
-          "titulo": "Vie · Descanso",
+          "titulo": "Sáb · Descanso",
           "ejercicios": [
             [
               "Descanso total",
@@ -1363,7 +1419,21 @@ window.PLAN = {
       "objetivo": "Convertir la fuerza en encadenes. Hito: 7b encadenado.",
       "dias": [
         {
-          "titulo": "Lun · Dedos de mantenimiento",
+          "titulo": "Lun · Descanso",
+          "ejercicios": [
+            [
+              "Descanso o movilidad suave",
+              "mov",
+              1,
+              "Libre",
+              null,
+              null,
+              "Recuperar del domingo en roca"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Dedos de mantenimiento",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -1404,7 +1474,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · Resistencia específica",
+          "titulo": "Mié · Resistencia específica",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -1453,7 +1523,30 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mié · Gimnasio corto y prevención",
+          "titulo": "Jue · Roca",
+          "ejercicios": [
+            [
+              "Pegues al proyecto",
+              "roca",
+              1,
+              "3 pegues",
+              9,
+              "40 min",
+              "7b; si cae, elige el siguiente"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Gimnasio corto y prevención",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -1517,30 +1610,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Jue · Roca",
-          "ejercicios": [
-            [
-              "Pegues al proyecto",
-              "roca",
-              1,
-              "3 pegues",
-              9,
-              "40 min",
-              "7b; si cae, elige el siguiente"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
-            ]
-          ]
-        },
-        {
-          "titulo": "Vie · Descanso",
+          "titulo": "Sáb · Descanso",
           "ejercicios": [
             [
               "Descanso total",
@@ -1592,7 +1662,21 @@ window.PLAN = {
       "objetivo": "Último empujón de primavera. Hito: 7b+ y un 7b a vista o al 2º pegue.",
       "dias": [
         {
-          "titulo": "Lun · Dedos de mantenimiento",
+          "titulo": "Lun · Descanso",
+          "ejercicios": [
+            [
+              "Descanso o movilidad suave",
+              "mov",
+              1,
+              "Libre",
+              null,
+              null,
+              "Recuperar del domingo en roca"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Dedos de mantenimiento",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -1633,7 +1717,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · Resistencia específica",
+          "titulo": "Mié · Resistencia específica",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -1682,7 +1766,30 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mié · Gimnasio corto y prevención",
+          "titulo": "Jue · Roca",
+          "ejercicios": [
+            [
+              "Pegues al proyecto",
+              "roca",
+              1,
+              "3 pegues",
+              9,
+              "40 min",
+              "7b+; en Montanejos si puede ser, para conocer la roca"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Gimnasio corto y prevención",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -1746,30 +1853,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Jue · Roca",
-          "ejercicios": [
-            [
-              "Pegues al proyecto",
-              "roca",
-              1,
-              "3 pegues",
-              9,
-              "40 min",
-              "7b+; en Montanejos si puede ser, para conocer la roca"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
-            ]
-          ]
-        },
-        {
-          "titulo": "Vie · Descanso",
+          "titulo": "Sáb · Descanso",
           "ejercicios": [
             [
               "Descanso total",
@@ -1821,7 +1905,21 @@ window.PLAN = {
       "objetivo": "Bajar intensidad, curar pieles y medir. En la semana 1 (descarga) repite los tests de la web.",
       "dias": [
         {
-          "titulo": "Lun · Bloque variado",
+          "titulo": "Lun · Descanso",
+          "ejercicios": [
+            [
+              "Descanso o movilidad suave",
+              "mov",
+              1,
+              "Libre",
+              null,
+              null,
+              "Recuperar del domingo en roca"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Bloque variado",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -1861,7 +1959,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · Volumen en muro",
+          "titulo": "Mié · Volumen en muro",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -1910,7 +2008,37 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mié · Gimnasio y prevención",
+          "titulo": "Jue · Roca o técnica",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Roca entre semana",
+              "roca",
+              1,
+              "Libre",
+              null,
+              null,
+              "Por la mañana temprano, que ya hace calor"
+            ],
+            [
+              "Si no vas a roca: bloques de técnica",
+              "tec",
+              1,
+              "45 min",
+              7
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Gimnasio y prevención",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -2000,37 +2128,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Jue · Roca o técnica",
-          "ejercicios": [
-            [
-              "Rutina de movilidad",
-              "mov",
-              1,
-              "10 min",
-              null,
-              null,
-              "Hombros, muñecas y cadera"
-            ],
-            [
-              "Roca entre semana",
-              "roca",
-              1,
-              "Libre",
-              null,
-              null,
-              "Por la mañana temprano, que ya hace calor"
-            ],
-            [
-              "Si no vas a roca: bloques de técnica",
-              "tec",
-              1,
-              "45 min",
-              7
-            ]
-          ]
-        },
-        {
-          "titulo": "Vie · Descanso",
+          "titulo": "Sáb · Descanso",
           "ejercicios": [
             [
               "Descanso total",
@@ -2073,7 +2171,21 @@ window.PLAN = {
       "objetivo": "Segundo bloque de fuerza, más alto que en febrero. Hito: superar el lastre del test de mayo y bloques de 7B.",
       "dias": [
         {
-          "titulo": "Lun · Dedos máximos",
+          "titulo": "Lun · Descanso",
+          "ejercicios": [
+            [
+              "Descanso o movilidad suave",
+              "mov",
+              1,
+              "Libre",
+              null,
+              null,
+              "Recuperar del domingo en roca"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Dedos máximos",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -2113,7 +2225,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · Resistencia de mantenimiento",
+          "titulo": "Mié · Resistencia de mantenimiento",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -2162,7 +2274,54 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mié · Gimnasio y prevención",
+          "titulo": "Jue · Bloque explosivo",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Lances y dinámicos",
+              "tec",
+              5,
+              "3 intentos",
+              8,
+              "3 min"
+            ],
+            [
+              "Dominada a un brazo asistida",
+              "trac",
+              4,
+              "3 por brazo",
+              9,
+              "3 min"
+            ],
+            [
+              "Front lever una pierna",
+              "core",
+              4,
+              "10 s",
+              8,
+              "2 min"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Gimnasio y prevención",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -2253,54 +2412,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Jue · Bloque explosivo",
-          "ejercicios": [
-            [
-              "Rutina de movilidad",
-              "mov",
-              1,
-              "10 min",
-              null,
-              null,
-              "Hombros, muñecas y cadera"
-            ],
-            [
-              "Calentamiento progresivo",
-              "tec",
-              1,
-              "20 min",
-              5,
-              null,
-              "Suspensiones suaves y bloques fáciles subiendo de grado"
-            ],
-            [
-              "Lances y dinámicos",
-              "tec",
-              5,
-              "3 intentos",
-              8,
-              "3 min"
-            ],
-            [
-              "Dominada a un brazo asistida",
-              "trac",
-              4,
-              "3 por brazo",
-              9,
-              "3 min"
-            ],
-            [
-              "Front lever una pierna",
-              "core",
-              4,
-              "10 s",
-              8,
-              "2 min"
-            ]
-          ]
-        },
-        {
-          "titulo": "Vie · Descanso",
+          "titulo": "Sáb · Descanso",
           "ejercicios": [
             [
               "Descanso total",
@@ -2343,7 +2455,21 @@ window.PLAN = {
       "objetivo": "Movimientos explosivos para los pasos clave del 8a. Hito: 7B en bloque.",
       "dias": [
         {
-          "titulo": "Lun · Potencia y dedos",
+          "titulo": "Lun · Descanso",
+          "ejercicios": [
+            [
+              "Descanso o movilidad suave",
+              "mov",
+              1,
+              "Libre",
+              null,
+              null,
+              "Recuperar del domingo en roca"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Potencia y dedos",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -2390,7 +2516,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · Fuerza-resistencia",
+          "titulo": "Mié · Fuerza-resistencia",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -2439,7 +2565,47 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mié · Gimnasio y prevención",
+          "titulo": "Jue · Bloque al límite",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Proyecto de bloque",
+              "trac",
+              1,
+              "45 min",
+              10,
+              null,
+              "Kilter o muro japonés"
+            ],
+            [
+              "Dragon flag",
+              "core",
+              3,
+              "5",
+              8,
+              "90 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Gimnasio y prevención",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -2530,47 +2696,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Jue · Bloque al límite",
-          "ejercicios": [
-            [
-              "Rutina de movilidad",
-              "mov",
-              1,
-              "10 min",
-              null,
-              null,
-              "Hombros, muñecas y cadera"
-            ],
-            [
-              "Calentamiento progresivo",
-              "tec",
-              1,
-              "20 min",
-              5,
-              null,
-              "Suspensiones suaves y bloques fáciles subiendo de grado"
-            ],
-            [
-              "Proyecto de bloque",
-              "trac",
-              1,
-              "45 min",
-              10,
-              null,
-              "Kilter o muro japonés"
-            ],
-            [
-              "Dragon flag",
-              "core",
-              3,
-              "5",
-              8,
-              "90 s"
-            ]
-          ]
-        },
-        {
-          "titulo": "Vie · Descanso",
+          "titulo": "Sáb · Descanso",
           "ejercicios": [
             [
               "Descanso total",
@@ -2613,7 +2739,21 @@ window.PLAN = {
       "objetivo": "Volver a llenar el depósito aeróbico antes del otoño. Hito: 30 min de ARCO sin bombearte.",
       "dias": [
         {
-          "titulo": "Lun · Dedos y bloque",
+          "titulo": "Lun · Descanso",
+          "ejercicios": [
+            [
+              "Descanso o movilidad suave",
+              "mov",
+              1,
+              "Libre",
+              null,
+              null,
+              "Recuperar del domingo en roca"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Dedos y bloque",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -2652,7 +2792,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · ARCO y circuitos",
+          "titulo": "Mié · ARCO y circuitos",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -2692,7 +2832,38 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mié · Gimnasio y prevención",
+          "titulo": "Jue · Roca o intervalos",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Roca entre semana",
+              "roca",
+              1,
+              "Libre",
+              null,
+              null,
+              "Volumen en 7a–7b"
+            ],
+            [
+              "Si no vas a roca: intervalos en muro japonés",
+              "res",
+              6,
+              "1 min on / 1 min off",
+              8,
+              "—"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Gimnasio y prevención",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -2774,38 +2945,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Jue · Roca o intervalos",
-          "ejercicios": [
-            [
-              "Rutina de movilidad",
-              "mov",
-              1,
-              "10 min",
-              null,
-              null,
-              "Hombros, muñecas y cadera"
-            ],
-            [
-              "Roca entre semana",
-              "roca",
-              1,
-              "Libre",
-              null,
-              null,
-              "Volumen en 7a–7b"
-            ],
-            [
-              "Si no vas a roca: intervalos en muro japonés",
-              "res",
-              6,
-              "1 min on / 1 min off",
-              8,
-              "—"
-            ]
-          ]
-        },
-        {
-          "titulo": "Vie · Descanso",
+          "titulo": "Sáb · Descanso",
           "ejercicios": [
             [
               "Descanso total",
@@ -2848,7 +2988,21 @@ window.PLAN = {
       "objetivo": "Entrenar el estilo del 8a: desplome largo y continuo. Elige ya la vía y trabájala por secciones. Hito: 7c encadenado. Semana 1: tests.",
       "dias": [
         {
-          "titulo": "Lun · Dedos y potencia",
+          "titulo": "Lun · Descanso",
+          "ejercicios": [
+            [
+              "Descanso o movilidad suave",
+              "mov",
+              1,
+              "Libre",
+              null,
+              null,
+              "Recuperar del domingo en roca"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Dedos y potencia",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -2888,7 +3042,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · Circuitos largos en desplome",
+          "titulo": "Mié · Circuitos largos en desplome",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -2929,7 +3083,38 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mié · Gimnasio corto y prevención",
+          "titulo": "Jue · Roca: Montanejos",
+          "ejercicios": [
+            [
+              "Proyecto de 7c",
+              "roca",
+              1,
+              "3 pegues",
+              9,
+              "40 min"
+            ],
+            [
+              "Secciones del 8a",
+              "roca",
+              1,
+              "Libre",
+              9,
+              null,
+              "Chapa la vía y trabaja secuencias y reposos"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Gimnasio corto y prevención",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -2993,38 +3178,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Jue · Roca: Montanejos",
-          "ejercicios": [
-            [
-              "Proyecto de 7c",
-              "roca",
-              1,
-              "3 pegues",
-              9,
-              "40 min"
-            ],
-            [
-              "Secciones del 8a",
-              "roca",
-              1,
-              "Libre",
-              9,
-              null,
-              "Chapa la vía y trabaja secuencias y reposos"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
-            ]
-          ]
-        },
-        {
-          "titulo": "Vie · Descanso",
+          "titulo": "Sáb · Descanso",
           "ejercicios": [
             [
               "Descanso total",
@@ -3075,7 +3229,21 @@ window.PLAN = {
       "objetivo": "Encadenar el 7c+ y llegar a hacer el 8a con un solo descuelgue. Hito: 7c+.",
       "dias": [
         {
-          "titulo": "Lun · Dedos de mantenimiento",
+          "titulo": "Lun · Descanso",
+          "ejercicios": [
+            [
+              "Descanso o movilidad suave",
+              "mov",
+              1,
+              "Libre",
+              null,
+              null,
+              "Recuperar del domingo en roca"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Dedos de mantenimiento",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -3114,7 +3282,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · Resistencia específica",
+          "titulo": "Mié · Resistencia específica",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -3163,7 +3331,30 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mié · Prevención y descanso activo",
+          "titulo": "Jue · Roca: Montanejos",
+          "ejercicios": [
+            [
+              "Pegues al 8a",
+              "roca",
+              1,
+              "2–3 pegues",
+              10,
+              "45 min",
+              "Pegues desde el suelo; si caes, sigue trabajando lo que falta"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Prevención y descanso activo",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -3219,30 +3410,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Jue · Roca: Montanejos",
-          "ejercicios": [
-            [
-              "Pegues al 8a",
-              "roca",
-              1,
-              "2–3 pegues",
-              10,
-              "45 min",
-              "Pegues desde el suelo; si caes, sigue trabajando lo que falta"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
-            ]
-          ]
-        },
-        {
-          "titulo": "Vie · Descanso",
+          "titulo": "Sáb · Descanso",
           "ejercicios": [
             [
               "Descanso total",
@@ -3292,7 +3460,21 @@ window.PLAN = {
       "objetivo": "Ventana principal para encadenar el 8a en Cova Negra.",
       "dias": [
         {
-          "titulo": "Lun · Dedos de mantenimiento",
+          "titulo": "Lun · Descanso",
+          "ejercicios": [
+            [
+              "Descanso o movilidad suave",
+              "mov",
+              1,
+              "Libre",
+              null,
+              null,
+              "Recuperar del domingo en roca"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Dedos de mantenimiento",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -3331,7 +3513,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · Resistencia específica",
+          "titulo": "Mié · Resistencia específica",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -3380,7 +3562,30 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mié · Prevención y descanso activo",
+          "titulo": "Jue · Roca: Montanejos",
+          "ejercicios": [
+            [
+              "Pegues al 8a",
+              "roca",
+              1,
+              "2–3 pegues",
+              10,
+              "45 min",
+              "Ir a por el encadene. Si no sale, apunta en qué paso caes"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Prevención y descanso activo",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -3436,30 +3641,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Jue · Roca: Montanejos",
-          "ejercicios": [
-            [
-              "Pegues al 8a",
-              "roca",
-              1,
-              "2–3 pegues",
-              10,
-              "45 min",
-              "Ir a por el encadene. Si no sale, apunta en qué paso caes"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
-            ]
-          ]
-        },
-        {
-          "titulo": "Vie · Descanso",
+          "titulo": "Sáb · Descanso",
           "ejercicios": [
             [
               "Descanso total",
@@ -3509,7 +3691,21 @@ window.PLAN = {
       "objetivo": "Últimas oportunidades en el 8a. En la semana 4, descanso y repaso del año.",
       "dias": [
         {
-          "titulo": "Lun · Dedos de mantenimiento",
+          "titulo": "Lun · Descanso",
+          "ejercicios": [
+            [
+              "Descanso o movilidad suave",
+              "mov",
+              1,
+              "Libre",
+              null,
+              null,
+              "Recuperar del domingo en roca"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Dedos de mantenimiento",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -3548,7 +3744,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mar · Resistencia específica",
+          "titulo": "Mié · Resistencia específica",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -3597,7 +3793,30 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Mié · Prevención y descanso activo",
+          "titulo": "Jue · Roca: Montanejos",
+          "ejercicios": [
+            [
+              "Pegues al 8a",
+              "roca",
+              1,
+              "2–3 pegues",
+              10,
+              "45 min",
+              "Últimos pegues antes de las fiestas"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Prevención y descanso activo",
           "ejercicios": [
             [
               "Rutina de movilidad",
@@ -3653,30 +3872,7 @@ window.PLAN = {
           ]
         },
         {
-          "titulo": "Jue · Roca: Montanejos",
-          "ejercicios": [
-            [
-              "Pegues al 8a",
-              "roca",
-              1,
-              "2–3 pegues",
-              10,
-              "45 min",
-              "Últimos pegues antes de las fiestas"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
-            ]
-          ]
-        },
-        {
-          "titulo": "Vie · Descanso",
+          "titulo": "Sáb · Descanso",
           "ejercicios": [
             [
               "Descanso total",
