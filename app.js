@@ -131,7 +131,8 @@
       if (w.rest) rpe = Math.max(4, rpe - 2);
       else if (w.k === 3) rpe = Math.min(10, rpe + 1);
     }
-    return { id: ex.id, name: ex.nombre, type: ex.tipo, sets, reps: ex.reps, rpe, rest: ex.descanso, note: ex.nota };
+    // con una sola serie no hay descanso entre series
+    return { id: ex.id, name: ex.nombre, type: ex.tipo, sets, reps: ex.reps, rpe, rest: sets === 1 && typeof ex.series === "number" && ex.series > 1 ? null : ex.descanso, note: ex.nota };
   }
 
   /* ---------- estado ---------- */
