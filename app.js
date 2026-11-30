@@ -47,10 +47,12 @@
       })),
     };
   }
+  // el diario de roca viaja con los tests: { atleta, tests, diario: [{ clave, fecha, dia, bloque, texto }] }
+  const withDiario = (d) => { if (d && !Array.isArray(d.diario)) d.diario = []; return d; };
   const noIds = (p) => JSON.parse(JSON.stringify(p, (k, v) => (k === "id" ? undefined : v)));
   const fileData = {
     plan: () => normalizePlan(clone({ inicio: FILE.inicio, mesociclos: FILE.mesociclos })),
-    tests: () => clone({ atleta: FILE.atleta, tests: FILE.tests }),
+    tests: () => withDiario(clone({ atleta: FILE.atleta, tests: FILE.tests, diario: FILE.diario })),
   };
   const fileHash = { plan: hash(noIds(fileData.plan())), tests: hash(fileData.tests()) };
   const valid = {
@@ -62,6 +64,7 @@
   function loadSection(sec) {
     const local = store.get(K[sec], null);
     if (local && valid[sec](local.data)) {
+      if (sec === "tests") withDiario(local.data);
       const same = hash(sec === "plan" ? noIds(local.data) : local.data) === fileHash[sec];
       conflict[sec] = !ghOn() && !same && local.base !== fileHash[sec];
       return sec === "plan" ? normalizePlan(local.data) : local.data;
@@ -288,6 +291,7 @@
       d.ejercicios.forEach((raw, i) => ul.append(exerciseItem(prescribe(raw, w), w.n, di, i)));
       p.append(ul);
       if (!d.ejercicios.length) p.append(el("p", "empty", editing ? "Este día no tiene ejercicios todavía." : "Día sin ejercicios. Descanso."));
+      if (!editing && d.ejercicios.some((e) => e.tipo === "roca")) p.append(journalBox(w, di, d));
       if (editing) {
         const add = el("button", "add-btn", `${icon("plus")}Añadir ejercicio`);
         add.type = "button"; add.dataset.act = "add-ex"; add.dataset.d = di;
@@ -302,6 +306,70 @@
       tabs.append(add);
     }
     markDay();
+  }
+
+  /* ---------- diario de roca ---------- */
+  const DIAS = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"];
+  function dayDate(w, d) {
+    const i = DIAS.indexOf(String(d.titulo).split(" · ")[0].trim());
+    return new Date(w.from.getTime() + Math.max(0, i) * DAY);
+  }
+  const jKey = (w, di) => `${w.n}:${di}`;
+  const jFind = (k) => T.diario.find((x) => x.clave === k);
+  let jTimer = null;
+  function journalBox(w, di, d) {
+    const k = jKey(w, di), cur = jFind(k);
+    const box = el("div", "journal");
+    const id = `jr-${w.n}-${di}`;
+    box.innerHTML = `
+      <label class="journal__l" for="${id}">Apuntes de la jornada</label>
+      <textarea class="input journal__t" id="${id}" rows="5" placeholder="Vías y grados, pegues al proyecto, dónde caes y por qué, secuencias, cómo estabas…">${esc(cur ? cur.texto : "")}</textarea>
+      <p class="journal__st" aria-live="polite">${cur ? `Guardado · ${esc(longDay(cur.fecha))}` : "Se guarda solo mientras escribes."}</p>`;
+    const ta = box.querySelector("textarea"), st = box.querySelector(".journal__st");
+    const commit = () => {
+      clearTimeout(jTimer); jTimer = null;
+      const texto = ta.value.replace(/\s+$/, "");
+      const i = T.diario.findIndex((x) => x.clave === k);
+      if (!texto.trim()) { if (i >= 0) T.diario.splice(i, 1); }
+      else {
+        const e = { clave: k, fecha: isoDay(dayDate(w, d)), dia: d.titulo, bloque: w.meso.nombre, texto };
+        if (i >= 0) T.diario[i] = e; else T.diario.push(e);
+      }
+      T.diario.sort((a, b) => (a.fecha < b.fecha ? -1 : a.fecha > b.fecha ? 1 : 0));
+      const ok = save("tests", true);
+      st.textContent = ok ? (texto.trim() ? `Guardado · ${longDay(isoDay(dayDate(w, d)))}` : "Sin apuntes") : "No se ha podido guardar";
+      renderJournal();
+    };
+    ta.addEventListener("input", () => { st.textContent = "Escribiendo…"; clearTimeout(jTimer); jTimer = setTimeout(commit, 700); });
+    ta.addEventListener("blur", () => { if (jTimer) commit(); });
+    return box;
+  }
+
+  function renderJournal() {
+    const list = $("#journal-list");
+    if (!list) return;
+    const items = T.diario.slice().sort((a, b) => (a.fecha < b.fecha ? 1 : a.fecha > b.fecha ? -1 : 0));
+    $("#journal-count").textContent = items.length ? (items.length === 1 ? "1 jornada apuntada" : `${items.length} jornadas apuntadas`) : "";
+    if (!items.length) {
+      list.innerHTML = `<p class="empty">Todavía no hay apuntes. En cada día de roca del plan tienes un cuadro para escribir cómo te ha ido.</p>`;
+      return;
+    }
+    const fmtMonth = new Intl.DateTimeFormat("es-ES", { month: "long", year: "numeric" });
+    const fmtDay = new Intl.DateTimeFormat("es-ES", { weekday: "long", day: "numeric", month: "long" });
+    const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+    let html = "", month = "";
+    for (const it of items) {
+      const dt = parseDay(it.fecha);
+      const m = dt ? cap(fmtMonth.format(dt)) : "Sin fecha";
+      if (m !== month) { html += `${month ? "</div>" : ""}<h3 class="jmonth">${esc(m)}</h3><div class="jgroup">`; month = m; }
+      const [wn, di] = String(it.clave).split(":").map(Number);
+      html += `<article class="jentry">
+        <header class="jentry__h"><div><p class="jentry__d">${esc(dt ? cap(fmtDay.format(dt)) : "")}</p><p class="jentry__m">${esc(it.dia || "")}${it.bloque ? ` · ${esc(it.bloque)}` : ""}</p></div>
+        ${wn < totalWeeks ? `<button class="btn btn--sm" type="button" data-act="goto-day" data-w="${wn}" data-d="${di}">Ver día</button>` : ""}</header>
+        <p class="jentry__t">${esc(it.texto)}</p>
+      </article>`;
+    }
+    list.innerHTML = html + "</div>";
   }
 
   function cell(label, value) {
@@ -798,6 +866,7 @@
       inicio: plan.inicio,
       atleta: T.atleta,
       tests: T.tests,
+      diario: T.diario,
       tipos: TIPOS,
       mesociclos: plan.mesociclos.map((m) => ({ nombre: m.nombre, objetivo: m.objetivo, dias: m.dias.map((d) => ({ titulo: d.titulo, ejercicios: d.ejercicios.map((e) => trim([e.nombre, e.tipo, e.series, e.reps, e.rpe, e.descanso, e.nota || null])) })) })),
     };
@@ -853,10 +922,10 @@
     if (!valid.plan(P) || !valid.tests(P)) throw new Error("El plan-data.js de GitHub no tiene el formato esperado.");
     return P;
   }
-  const sameAsLocal = (P) => hash(noIds(normalizePlan(clone({ inicio: P.inicio, mesociclos: P.mesociclos })))) === hash(noIds(plan)) && hash({ atleta: P.atleta, tests: P.tests }) === hash(T);
+  const sameAsLocal = (P) => hash(noIds(normalizePlan(clone({ inicio: P.inicio, mesociclos: P.mesociclos })))) === hash(noIds(plan)) && hash({ atleta: P.atleta, tests: P.tests, diario: P.diario || [] }) === hash(T);
   function adopt(P) {
     plan = normalizePlan(clone({ inicio: P.inicio, mesociclos: P.mesociclos }));
-    T = clone({ atleta: P.atleta, tests: P.tests });
+    T = withDiario(clone({ atleta: P.atleta, tests: P.tests, diario: P.diario }));
     applyingRemote = true;
     save("plan", true); save("tests", true);
     applyingRemote = false;
@@ -1007,7 +1076,7 @@
       let d;
       try { d = JSON.parse(r.result); } catch { toast("Ese archivo no es una copia válida"); return; }
       if (!d || !valid.plan(d.plan) || !valid.tests(d.tests)) { toast("Ese archivo no es una copia del plan de escalada"); return; }
-      plan = normalizePlan(d.plan); T = d.tests;
+      plan = normalizePlan(d.plan); T = withDiario(d.tests);
       Object.keys(done).forEach((k) => delete done[k]);
       Object.assign(done, d.hecho || {});
       store.set(K.done, done);
@@ -1039,6 +1108,7 @@
     });
     $("#view-entreno").hidden = v !== "entreno";
     $("#view-tests").hidden = v !== "tests";
+    $("#view-diario").hidden = v !== "diario";
     if (location.hash !== "#" + v) history.replaceState(null, "", "#" + v);
     window.scrollTo(0, 0);
   }
@@ -1051,6 +1121,7 @@
     renderTopo();
     renderWeek();
     renderTests();
+    renderJournal();
   }
 
   /* ---------- eventos ---------- */
@@ -1079,6 +1150,7 @@
           conflict[d.sec] = false;
           renderAll(); toast(d.sec === "plan" ? "Usando el plan nuevo" : "Usando los tests del archivo");
           return;
+        case "goto-day": selWeek = +d.w; selDay = +d.d; showView("entreno"); renderWeek(); return;
         case "gh-mine": return resolveConflict(true);
         case "gh-theirs": return resolveConflict(false);
         case "keep-local": {
@@ -1132,7 +1204,7 @@
     if (document.visibilityState === "visible" && ghOn() && Date.now() - lastPull > 30000) pull();
   });
   window.addEventListener("online", () => { if (ghOn()) (gh.pending ? syncNow() : pull()); });
-  showView(location.hash === "#tests" ? "tests" : "entreno");
+  showView(["#tests", "#diario"].includes(location.hash) ? location.hash.slice(1) : "entreno");
 
   // App instalable y sin conexión (solo funciona servida por https o localhost)
   if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {

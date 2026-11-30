@@ -193,6 +193,7 @@ window.PLAN = {
       ]
     }
   ],
+  "diario": [],
   "tipos": {
     "mov": {
       "nombre": "Movilidad",
@@ -518,15 +519,6 @@ window.PLAN = {
               6,
               null,
               "En una vía desplomada y limpia: de cerca del seguro a más lejos"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         }
@@ -821,15 +813,6 @@ window.PLAN = {
               6,
               null,
               "6b–6c para acabar el día"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         }
@@ -1122,15 +1105,6 @@ window.PLAN = {
               6,
               null,
               "6c a vista"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         }
@@ -1400,15 +1374,6 @@ window.PLAN = {
               9,
               null,
               "Lee la vía 5 min antes"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         }
@@ -1533,15 +1498,6 @@ window.PLAN = {
               9,
               "40 min",
               "7b; si cae, elige el siguiente"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         },
@@ -1643,15 +1599,6 @@ window.PLAN = {
               10,
               "40 min",
               "7b; si cae, elige el siguiente"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         }
@@ -1776,15 +1723,6 @@ window.PLAN = {
               9,
               "40 min",
               "7b+; en Montanejos si puede ser, para conocer la roca"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         },
@@ -1886,15 +1824,6 @@ window.PLAN = {
               10,
               "40 min",
               "7b+; en Montanejos si puede ser, para conocer la roca"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         }
@@ -2152,15 +2081,6 @@ window.PLAN = {
               7,
               null,
               "Zona de sombra; 6c–7a"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         }
@@ -2437,15 +2357,6 @@ window.PLAN = {
               null,
               null,
               "Pegues cortos y duros; madruga"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         }
@@ -2723,15 +2634,6 @@ window.PLAN = {
               null,
               null,
               "Si hace mucho calor, cámbialo por sesión de vías en el roco"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         }
@@ -2975,15 +2877,6 @@ window.PLAN = {
               7,
               null,
               "6c–7b; cuantos más metros, mejor"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         }
@@ -3107,15 +3000,6 @@ window.PLAN = {
               9,
               null,
               "Chapa la vía y trabaja secuencias y reposos"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         },
@@ -3216,15 +3100,6 @@ window.PLAN = {
               9,
               null,
               "Une tramos: de reposo a reposo"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         }
@@ -3349,15 +3224,6 @@ window.PLAN = {
               10,
               "45 min",
               "Pegues desde el suelo; si caes, sigue trabajando lo que falta"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         },
@@ -3449,15 +3315,6 @@ window.PLAN = {
               10,
               "45 min",
               "Pegues desde el suelo; si caes, sigue trabajando lo que falta"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         }
@@ -3582,15 +3439,6 @@ window.PLAN = {
               10,
               "45 min",
               "Ir a por el encadene. Si no sale, apunta en qué paso caes"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         },
@@ -3682,15 +3530,6 @@ window.PLAN = {
               10,
               "45 min",
               "Ir a por el encadene. Si no sale, apunta en qué paso caes"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         }
@@ -3815,15 +3654,6 @@ window.PLAN = {
               10,
               "45 min",
               "Últimos pegues antes de las fiestas"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         },
@@ -3915,15 +3745,6 @@ window.PLAN = {
               10,
               "45 min",
               "Últimos pegues antes de las fiestas"
-            ],
-            [
-              "Anotar la jornada",
-              "tec",
-              1,
-              "5 min",
-              null,
-              null,
-              "Qué vías, qué pegues y qué te ha hecho caer"
             ]
           ]
         }

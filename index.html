@@ -39,6 +39,7 @@
     <symbol id="i-sync" viewBox="0 0 16 16"><path d="M13 6.5A5 5 0 0 0 3.7 5M3 9.5A5 5 0 0 0 12.3 11M3.5 2.5V5.2h2.7M12.5 13.5v-2.7H9.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-dot" viewBox="0 0 16 16"><circle cx="8" cy="8" r="2.5" fill="currentColor"/></symbol>
     <symbol id="i-week" viewBox="0 0 20 20"><rect x="2.5" y="4" width="15" height="13.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 8.5h15M6.5 2.5v3M13.5 2.5v3M6 12h2M9 12h2M12 12h2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-book" viewBox="0 0 20 20"><path d="M4 3.5h9.5a2 2 0 0 1 2 2v11H6a2 2 0 0 1-2-2zM4 14.5a2 2 0 0 1 2-2h9.5M7.5 7h5M7.5 9.5h3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-chart" viewBox="0 0 20 20"><path d="M3 16.5h14M5.5 13.5v-3M10 13.5v-7M14.5 13.5V4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
   </svg>
 
@@ -51,6 +52,7 @@
       <nav class="tabs-main" aria-label="Secciones">
         <button class="tab-main" type="button" data-view="entreno" aria-current="page"><svg aria-hidden="true"><use href="#i-week"/></svg><span>Entreno</span></button>
         <button class="tab-main" type="button" data-view="tests"><svg aria-hidden="true"><use href="#i-chart"/></svg><span>Tests</span></button>
+        <button class="tab-main" type="button" data-view="diario"><svg aria-hidden="true"><use href="#i-book"/></svg><span>Diario</span></button>
       </nav>
       <button class="icon-btn icon-btn--bar" type="button" data-act="settings" aria-label="Ajustes y copia de seguridad"><svg aria-hidden="true"><use href="#i-gear"/></svg></button>
     </div>
@@ -129,6 +131,20 @@
         <p class="note">Toca un test para apuntar el resultado. Se guarda en este dispositivo.</p>
         <div id="test-groups"></div>
         <button class="add-btn add-btn--group" type="button" data-act="add-group"><svg><use href="#i-plus"/></svg>Añadir grupo de tests</button>
+      </div>
+    </section>
+
+    <!-- DIARIO -->
+    <section class="view" id="view-diario" aria-labelledby="h-diario" hidden>
+      <div class="wrap">
+        <div class="tests-head">
+          <div>
+            <h2 id="h-diario">Diario de roca</h2>
+            <p class="tests-head__dates" id="journal-count"></p>
+          </div>
+        </div>
+        <p class="note">Lo que apuntas en cada día de roca, del más reciente al más antiguo.</p>
+        <div id="journal-list"></div>
       </div>
     </section>
   </main>
