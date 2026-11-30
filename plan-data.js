@@ -12,199 +12,3706 @@
 */
 
 window.PLAN = {
-  inicio: "2026-11-02",
-
-  atleta: {
-    altura: { valor: 178, unidad: "cm" },
-    peso: { antes: 70.5, ahora: 69.8, unidad: "kg" },
-    grado: { boulder: "7A", via: "7b" },
-    fechaAntes: "2026-07-20",
-    fechaAhora: "2026-10-26",
+  "inicio": "2026-12-07",
+  "atleta": {
+    "altura": {
+      "valor": 178,
+      "unidad": "cm"
+    },
+    "peso": {
+      "antes": 70.5,
+      "ahora": 69.8,
+      "unidad": "kg"
+    },
+    "grado": {
+      "boulder": "7A",
+      "via": "6c+"
+    },
+    "fechaAntes": "2026-07-20",
+    "fechaAhora": "2026-10-26"
   },
-
-  tests: [
+  "tests": [
     {
-      grupo: "Movilidad",
-      items: [
-        { nombre: "Flexión de hombro", antes: "D", ahora: "C", mejor: "letra" },
-        { nombre: "Flexibilidad lateral", antes: 186, ahora: 191, unidad: "cm", mejor: "sube" },
-        { nombre: "Flexión de cadera", lados: { izq: [128, 133], dcha: [126, 130] }, unidad: "cm", mejor: "sube" },
-        { nombre: "Flexibilidad frontal", antes: "D", ahora: "D", mejor: "letra" },
-        { nombre: "Movilidad de tobillo", lados: { izq: [14, 16], dcha: [15, 15] }, unidad: "cm", mejor: "sube" },
-        { nombre: "Hombro en rotación", lados: { izq: ["C", "C"], dcha: ["D", "C"] }, mejor: "letra" },
-      ],
+      "grupo": "Movilidad",
+      "items": [
+        {
+          "nombre": "Flexión de hombro",
+          "antes": "D",
+          "ahora": "C",
+          "mejor": "letra"
+        },
+        {
+          "nombre": "Flexibilidad lateral",
+          "antes": 186,
+          "ahora": 191,
+          "unidad": "cm",
+          "mejor": "sube"
+        },
+        {
+          "nombre": "Flexión de cadera",
+          "lados": {
+            "izq": [
+              128,
+              133
+            ],
+            "dcha": [
+              126,
+              130
+            ]
+          },
+          "unidad": "cm",
+          "mejor": "sube"
+        },
+        {
+          "nombre": "Flexibilidad frontal",
+          "antes": "D",
+          "ahora": "D",
+          "mejor": "letra"
+        },
+        {
+          "nombre": "Movilidad de tobillo",
+          "lados": {
+            "izq": [
+              14,
+              16
+            ],
+            "dcha": [
+              15,
+              15
+            ]
+          },
+          "unidad": "cm",
+          "mejor": "sube"
+        },
+        {
+          "nombre": "Hombro en rotación",
+          "lados": {
+            "izq": [
+              "C",
+              "C"
+            ],
+            "dcha": [
+              "D",
+              "C"
+            ]
+          },
+          "mejor": "letra"
+        }
+      ]
     },
     {
-      grupo: "Fuerza",
-      items: [
-        { nombre: "Dominada 1RM (lastre)", antes: 22, ahora: 28, unidad: "kg", mejor: "sube" },
-        { nombre: "Suspensión 20 mm 10 s (lastre)", antes: 12, ahora: 17, unidad: "kg", mejor: "sube" },
-        { nombre: "Bloqueo a 90°", antes: 18, ahora: 16, unidad: "s", mejor: "sube" },
-        { nombre: "Fuerza escapular", antes: "C", ahora: "B", mejor: "letra" },
-        { nombre: "Front lever", antes: "D", ahora: "C", mejor: "letra" },
-      ],
+      "grupo": "Fuerza",
+      "items": [
+        {
+          "nombre": "Dominada 1RM (lastre)",
+          "antes": 22,
+          "ahora": 28,
+          "unidad": "kg",
+          "mejor": "sube"
+        },
+        {
+          "nombre": "Suspensión 20 mm 10 s (lastre)",
+          "antes": 12,
+          "ahora": 17,
+          "unidad": "kg",
+          "mejor": "sube"
+        },
+        {
+          "nombre": "Bloqueo a 90°",
+          "antes": 18,
+          "ahora": 16,
+          "unidad": "s",
+          "mejor": "sube"
+        },
+        {
+          "nombre": "Fuerza escapular",
+          "antes": "C",
+          "ahora": "B",
+          "mejor": "letra"
+        },
+        {
+          "nombre": "Front lever",
+          "antes": "D",
+          "ahora": "C",
+          "mejor": "letra"
+        }
+      ]
     },
     {
-      grupo: "Resistencia y core",
-      items: [
-        { nombre: "Suspensiones 7/3 al 60 %", antes: 84, ahora: 105, unidad: "s", mejor: "sube" },
-        { nombre: "Dominadas máximas", antes: 16, ahora: 19, unidad: "reps", mejor: "sube" },
-        { nombre: "Plancha frontal", antes: 150, ahora: 180, unidad: "s", mejor: "sube" },
-        { nombre: "Plancha lateral", lados: { izq: [95, 110], dcha: [100, 105] }, unidad: "s", mejor: "sube" },
-        { nombre: "Hollow body", antes: 60, ahora: 55, unidad: "s", mejor: "sube" },
-        { nombre: "Flexiones en 60 s", antes: 41, ahora: 44, unidad: "reps", mejor: "sube" },
-      ],
-    },
+      "grupo": "Resistencia y core",
+      "items": [
+        {
+          "nombre": "Suspensiones 7/3 al 60 %",
+          "antes": 84,
+          "ahora": 105,
+          "unidad": "s",
+          "mejor": "sube"
+        },
+        {
+          "nombre": "Dominadas máximas",
+          "antes": 16,
+          "ahora": 19,
+          "unidad": "reps",
+          "mejor": "sube"
+        },
+        {
+          "nombre": "Plancha frontal",
+          "antes": 150,
+          "ahora": 180,
+          "unidad": "s",
+          "mejor": "sube"
+        },
+        {
+          "nombre": "Plancha lateral",
+          "lados": {
+            "izq": [
+              95,
+              110
+            ],
+            "dcha": [
+              100,
+              105
+            ]
+          },
+          "unidad": "s",
+          "mejor": "sube"
+        },
+        {
+          "nombre": "Hollow body",
+          "antes": 60,
+          "ahora": 55,
+          "unidad": "s",
+          "mejor": "sube"
+        },
+        {
+          "nombre": "Flexiones en 60 s",
+          "antes": 41,
+          "ahora": 44,
+          "unidad": "reps",
+          "mejor": "sube"
+        }
+      ]
+    }
   ],
-
-  // Tipos de bloque: nombre visible y color (usa las variables de styles.css)
-  tipos: {
-    mov: { nombre: "Movilidad", color: "var(--t-mov)" },
-    tec: { nombre: "Técnica", color: "var(--t-tec)" },
-    dedos: { nombre: "Fuerza de dedos", color: "var(--t-dedos)" },
-    trac: { nombre: "Tracción", color: "var(--t-trac)" },
-    gym: { nombre: "Fuerza general", color: "var(--t-gym)" },
-    core: { nombre: "Core", color: "var(--t-core)" },
-    res: { nombre: "Resistencia", color: "var(--t-res)" },
-    prev: { nombre: "Prevención", color: "var(--t-prev)" },
-    flex: { nombre: "Flexibilidad", color: "var(--t-flex)" },
-    roca: { nombre: "Escalada libre", color: "var(--t-roca)" },
+  "tipos": {
+    "mov": {
+      "nombre": "Movilidad",
+      "color": "var(--t-mov)"
+    },
+    "tec": {
+      "nombre": "Técnica",
+      "color": "var(--t-tec)"
+    },
+    "dedos": {
+      "nombre": "Fuerza de dedos",
+      "color": "var(--t-dedos)"
+    },
+    "trac": {
+      "nombre": "Tracción",
+      "color": "var(--t-trac)"
+    },
+    "gym": {
+      "nombre": "Fuerza general",
+      "color": "var(--t-gym)"
+    },
+    "core": {
+      "nombre": "Core",
+      "color": "var(--t-core)"
+    },
+    "res": {
+      "nombre": "Resistencia",
+      "color": "var(--t-res)"
+    },
+    "prev": {
+      "nombre": "Prevención",
+      "color": "var(--t-prev)"
+    },
+    "flex": {
+      "nombre": "Flexibilidad",
+      "color": "var(--t-flex)"
+    },
+    "roca": {
+      "nombre": "Escalada libre",
+      "color": "var(--t-roca)"
+    }
   },
-
-  mesociclos: [
+  "mesociclos": [
     {
-      nombre: "Base",
-      objetivo: "Volumen, técnica y tendones preparados para cargar.",
-      dias: [
-        { titulo: "Dedos y volumen", ejercicios: [
-          ["Rutina de movilidad", "mov", 1, "10 min", null, null, "Hombros, muñecas y cadera"],
-          ["Calentamiento técnico", "tec", 1, "15 min", 5, null, "Bloques fáciles, pies silenciosos"],
-          ["Suspensiones 20 mm", "dedos", 5, "10 s", 7, "2 min", "Media regleta, sin lastre"],
-          ["4×4 en bloque", "res", 4, "4 bloques", 7, "3 min", "Grado 2 por debajo del máximo"],
-        ]},
-        { titulo: "Gimnasio", ejercicios: [
-          ["Peso muerto rumano", "gym", 4, "8", 7, "2 min"],
-          ["Remo con barra", "gym", 4, "8", 7, "2 min"],
-          ["Press banca", "gym", 3, "10", 7, "90 s", "Antagonista"],
-          ["Sentadilla búlgara", "gym", 3, "8 por pierna", 7, "90 s"],
-          ["Elevación de piernas en barra", "core", 3, "10", 7, "60 s"],
-          ["Rueda abdominal", "core", 3, "10", 7, "60 s"],
-        ]},
-        { titulo: "Técnica en vía", ejercicios: [
-          ["Rutina de movilidad", "mov", 1, "10 min", null, null],
-          ["Vías de técnica", "tec", 4, "1 vía", 6, "5 min", "Una con pies de adherencia, otra en desplome"],
-          ["Suspensiones intermitentes 7/3", "res", 3, "6 reps", 7, "3 min", "Regleta 20 mm"],
-          ["Escalada continua", "res", 2, "12 min", 6, "6 min", "Grado cómodo sin bajar del muro"],
-        ]},
-        { titulo: "Prevención", ejercicios: [
-          ["Extensores de muñeca con goma", "prev", 3, "15", 6, "45 s"],
-          ["Rotación externa de hombro", "prev", 3, "12", 6, "45 s"],
-          ["Face pull", "prev", 3, "15", 7, "60 s"],
-          ["Flexiones en anillas", "gym", 3, "10", 7, "90 s"],
-          ["Estiramiento de gemelo", "flex", 2, "45 s", null, "15 s"],
-          ["Jefferson curl", "flex", 2, "8", 6, "60 s", "Lento, peso ligero"],
-        ]},
-        { titulo: "Tracción y bloque", ejercicios: [
-          ["Rutina de movilidad", "mov", 1, "10 min", null, null],
-          ["Calentamiento técnico", "tec", 1, "15 min", 5, null],
-          ["Dominadas lastradas", "trac", 4, "5", 7, "3 min"],
-          ["Bloqueos 90° y 120°", "trac", 3, "2 × 8 s", 7, "2 min"],
-          ["Boulder a proyecto", "tec", 1, "45 min", 8, null, "Elige 3 bloques del límite"],
-          ["Couch stretch", "flex", 2, "60 s", null, "15 s"],
-          ["Frog pose", "flex", 2, "60 s", null, "15 s"],
-        ]},
-        { titulo: "Escalada libre", ejercicios: [
-          ["Indoor u outdoor", "roca", 1, "Libre", null, null, "Disfruta, sin series"],
-        ]},
-      ],
+      "nombre": "Transición y técnica",
+      "objetivo": "Escalar mucho y fácil, pies precisos y perder el miedo a caer. Hito: 6c a vista y primer 7a trabajado.",
+      "dias": [
+        {
+          "titulo": "Lun · Dedos y bloque",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Suspensiones 20 mm",
+              "dedos",
+              5,
+              "10 s",
+              7,
+              "2 min",
+              "Sin lastre o +5 kg"
+            ],
+            [
+              "Bloque técnico en Kilter",
+              "tec",
+              1,
+              "40 min",
+              7,
+              null,
+              "6B–6C de estilos variados, cada bloque en 1–2 pegues"
+            ],
+            [
+              "Hollow body",
+              "core",
+              3,
+              "30 s",
+              7,
+              "60 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Volumen en vía",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Vías de calentamiento",
+              "tec",
+              2,
+              "1 vía",
+              5,
+              "5 min",
+              "Dos grados por debajo de tu máximo"
+            ],
+            [
+              "Pirámide a vista",
+              "res",
+              6,
+              "1 vía",
+              7,
+              "6 min",
+              "2 de 6a+, 2 de 6b+, 2 de 6c. Leer cada vía antes de subir"
+            ],
+            [
+              "Escalada continua (ARCO)",
+              "res",
+              2,
+              "15 min",
+              5,
+              "8 min",
+              "Muro de resina 30°, sin bombearte"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mié · Gimnasio y prevención",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Sentadilla búlgara",
+              "gym",
+              3,
+              "8 por pierna",
+              7,
+              "90 s",
+              "Rodilla estable, sin dolor"
+            ],
+            [
+              "Peso muerto rumano",
+              "gym",
+              3,
+              "8",
+              7,
+              "2 min"
+            ],
+            [
+              "Step-down excéntrico",
+              "prev",
+              3,
+              "10 por pierna",
+              7,
+              "60 s",
+              "Rodilla operada: lento y alineada con el pie"
+            ],
+            [
+              "Nordic curl asistido",
+              "prev",
+              3,
+              "6",
+              7,
+              "90 s",
+              "Isquios, protegen el cruzado"
+            ],
+            [
+              "Press banca o flexiones en anillas",
+              "gym",
+              3,
+              "10",
+              7,
+              "90 s",
+              "Antagonista"
+            ],
+            [
+              "Extensores de muñeca con goma",
+              "prev",
+              3,
+              "15",
+              6,
+              "45 s"
+            ],
+            [
+              "Rotación externa de hombro",
+              "prev",
+              3,
+              "12",
+              6,
+              "45 s"
+            ],
+            [
+              "Face pull",
+              "prev",
+              3,
+              "15",
+              7,
+              "60 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Jue · Técnica en desplome (o roca)",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Pies silenciosos en muro 30°",
+              "tec",
+              4,
+              "1 bloque",
+              6,
+              "2 min",
+              "Si suena el pie, repites"
+            ],
+            [
+              "Caídas controladas en vía",
+              "tec",
+              1,
+              "6 caídas",
+              6,
+              null,
+              "De más fácil a más lejos del seguro"
+            ],
+            [
+              "Front lever tuck",
+              "core",
+              4,
+              "10 s",
+              7,
+              "2 min"
+            ],
+            [
+              "Si vas a roca",
+              "roca",
+              1,
+              "Libre",
+              null,
+              null,
+              "Cambia este día por roca: volumen de 6b–6c"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Descanso",
+          "ejercicios": [
+            [
+              "Descanso total",
+              "flex",
+              1,
+              "Libre",
+              null,
+              null,
+              "Dormir bien y comer bien también es entrenar"
+            ]
+          ]
+        },
+        {
+          "titulo": "Dom · Roca",
+          "ejercicios": [
+            [
+              "Volumen en roca",
+              "roca",
+              1,
+              "6–8 vías",
+              7,
+              null,
+              "6a–6c a vista; 1 vía de 7a para trabajar movimientos"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        }
+      ]
     },
     {
-      nombre: "Fuerza-resistencia",
-      objetivo: "Aguantar más movimientos duros seguidos.",
-      dias: [
-        { titulo: "Dedos y circuitos", ejercicios: [
-          ["Rutina de movilidad", "mov", 1, "10 min", null, null],
-          ["Calentamiento técnico", "tec", 1, "15 min", 5, null],
-          ["Suspensiones 20 mm lastradas", "dedos", 5, "10 s", 8, "2 min", "+ lastre de tu último test"],
-          ["Circuito de 20 movimientos", "res", 4, "1 circuito", 8, "4 min"],
-        ]},
-        { titulo: "Gimnasio", ejercicios: [
-          ["Peso muerto", "gym", 4, "5", 8, "3 min"],
-          ["Remo con barra", "gym", 4, "6", 8, "2 min"],
-          ["Press banca inclinado", "gym", 3, "8", 7, "90 s"],
-          ["Sentadilla búlgara", "gym", 3, "6 por pierna", 8, "2 min"],
-          ["Toes to bar", "core", 3, "8", 8, "60 s"],
-          ["Pallof press", "core", 3, "12 por lado", 7, "45 s"],
-        ]},
-        { titulo: "Resistencia en vía", ejercicios: [
-          ["Rutina de movilidad", "mov", 1, "10 min", null, null],
-          ["Vías de calentamiento", "tec", 2, "1 vía", 5, "5 min"],
-          ["Suspensiones intermitentes 7/3", "res", 4, "6 reps", 8, "3 min"],
-          ["Vía-descuelgue-vía", "res", 3, "2 vías", 8, "8 min", "Sin descanso entre las dos"],
-        ]},
-        { titulo: "Prevención", ejercicios: [
-          ["Extensores de muñeca con goma", "prev", 3, "15", 6, "45 s"],
-          ["Rotación externa de hombro", "prev", 3, "12", 6, "45 s"],
-          ["Press militar con mancuerna", "gym", 3, "8", 7, "90 s"],
-          ["Fondos en paralelas", "gym", 3, "10", 7, "90 s"],
-          ["Estiramiento de isquios con goma", "flex", 2, "60 s", null, "15 s"],
-          ["Jefferson curl", "flex", 2, "8", 6, "60 s"],
-        ]},
-        { titulo: "Tracción y bloque", ejercicios: [
-          ["Rutina de movilidad", "mov", 1, "10 min", null, null],
-          ["Calentamiento técnico", "tec", 1, "15 min", 5, null],
-          ["Dominadas en 3 posiciones", "trac", 4, "3 × 3", 8, "3 min", "Abierta, neutra, cerrada"],
-          ["Front lever tuck", "core", 4, "10 s", 8, "2 min"],
-          ["Bloques en series de 4", "res", 3, "4 bloques", 8, "5 min"],
-          ["Pigeon pose", "flex", 2, "60 s", null, "15 s"],
-        ]},
-        { titulo: "Escalada libre", ejercicios: [
-          ["Indoor u outdoor", "roca", 1, "Libre", null, null, "Prueba una vía larga"],
-        ]},
-      ],
+      "nombre": "Base aeróbica",
+      "objetivo": "Más metros por semana y antebrazos que recuperan rápido. Hito: encadenar tu primer 7a.",
+      "dias": [
+        {
+          "titulo": "Lun · Dedos y bloque",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Suspensiones 20 mm lastradas",
+              "dedos",
+              5,
+              "10 s",
+              7,
+              "2 min",
+              "+8 a +10 kg"
+            ],
+            [
+              "Boulder a proyecto en Kilter",
+              "tec",
+              1,
+              "45 min",
+              8,
+              null,
+              "3 bloques de 6C+–7A, descansa 3 min entre pegues"
+            ],
+            [
+              "Elevación de piernas en barra",
+              "core",
+              3,
+              "10",
+              7,
+              "60 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Resistencia aeróbica",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Vías de calentamiento",
+              "tec",
+              2,
+              "1 vía",
+              5,
+              "5 min",
+              "Dos grados por debajo de tu máximo"
+            ],
+            [
+              "ARCO en muro de resina",
+              "res",
+              3,
+              "15 min",
+              5,
+              "5 min",
+              "Bombeo suave, nunca fuerte"
+            ],
+            [
+              "Vías encadenadas a vista",
+              "res",
+              4,
+              "1 vía",
+              7,
+              "5 min",
+              "6b+–6c"
+            ],
+            [
+              "Frog pose",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s",
+              "Cadera abierta para pegarte a la pared en desplome"
+            ],
+            [
+              "Couch stretch",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mié · Gimnasio y prevención",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Sentadilla búlgara",
+              "gym",
+              3,
+              "8 por pierna",
+              7,
+              "90 s",
+              "Rodilla estable, sin dolor"
+            ],
+            [
+              "Peso muerto rumano",
+              "gym",
+              3,
+              "8",
+              7,
+              "2 min"
+            ],
+            [
+              "Step-down excéntrico",
+              "prev",
+              3,
+              "10 por pierna",
+              7,
+              "60 s",
+              "Rodilla operada: lento y alineada con el pie"
+            ],
+            [
+              "Nordic curl asistido",
+              "prev",
+              3,
+              "6",
+              7,
+              "90 s",
+              "Isquios, protegen el cruzado"
+            ],
+            [
+              "Press banca o flexiones en anillas",
+              "gym",
+              3,
+              "10",
+              7,
+              "90 s",
+              "Antagonista"
+            ],
+            [
+              "Extensores de muñeca con goma",
+              "prev",
+              3,
+              "15",
+              6,
+              "45 s"
+            ],
+            [
+              "Rotación externa de hombro",
+              "prev",
+              3,
+              "12",
+              6,
+              "45 s"
+            ],
+            [
+              "Face pull",
+              "prev",
+              3,
+              "15",
+              7,
+              "60 s"
+            ],
+            [
+              "Remo con barra",
+              "gym",
+              3,
+              "8",
+              7,
+              "2 min"
+            ]
+          ]
+        },
+        {
+          "titulo": "Jue · Roca o técnica",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Roca entre semana",
+              "roca",
+              1,
+              "Libre",
+              null,
+              null,
+              "Volumen 6b–6c+ y pegues al 7a"
+            ],
+            [
+              "Si no vas a roca: vías de técnica",
+              "tec",
+              5,
+              "1 vía",
+              7,
+              "5 min",
+              "Una de placa, una de desplome, una de regletas"
+            ],
+            [
+              "Front lever tuck",
+              "core",
+              4,
+              "12 s",
+              7,
+              "2 min"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Descanso",
+          "ejercicios": [
+            [
+              "Descanso total",
+              "flex",
+              1,
+              "Libre",
+              null,
+              null,
+              "Dormir bien y comer bien también es entrenar"
+            ]
+          ]
+        },
+        {
+          "titulo": "Dom · Roca",
+          "ejercicios": [
+            [
+              "Proyecto de 7a",
+              "roca",
+              1,
+              "3–4 pegues",
+              9,
+              "30 min",
+              "Trabaja por secciones, luego pegues desde el suelo"
+            ],
+            [
+              "Volumen",
+              "roca",
+              1,
+              "3–4 vías",
+              6,
+              null,
+              "6b–6c para acabar el día"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        }
+      ]
     },
     {
-      nombre: "Potencia",
-      objetivo: "Movimientos explosivos y bloques al límite.",
-      dias: [
-        { titulo: "Dedos al máximo", ejercicios: [
-          ["Rutina de movilidad", "mov", 1, "10 min", null, null],
-          ["Calentamiento técnico", "tec", 1, "20 min", 5, null, "Sube de grado poco a poco"],
-          ["Suspensiones 15 mm máximas", "dedos", 6, "7 s", 9, "3 min"],
-          ["Campus 1-3-5", "dedos", 4, "1 subida", 9, "3 min", "Solo si no hay molestias"],
-        ]},
-        { titulo: "Gimnasio potente", ejercicios: [
-          ["Peso muerto", "gym", 4, "3", 8, "3 min", "Velocidad máxima en la subida"],
-          ["Dominadas explosivas", "trac", 4, "4", 8, "2 min"],
-          ["Press banca", "gym", 3, "5", 8, "2 min"],
-          ["Saltos al cajón", "gym", 3, "5", 7, "90 s"],
-          ["Dragon flag", "core", 3, "5", 8, "90 s"],
-        ]},
-        { titulo: "Bloque explosivo", ejercicios: [
-          ["Rutina de movilidad", "mov", 1, "10 min", null, null],
-          ["Calentamiento técnico", "tec", 1, "15 min", 5, null],
-          ["Lances y dinámicos", "tec", 5, "3 intentos", 8, "3 min"],
-          ["Boulder máximo", "trac", 1, "40 min", 9, null, "Descansa 4 min entre pegues"],
-        ]},
-        { titulo: "Prevención", ejercicios: [
-          ["Extensores de muñeca con goma", "prev", 3, "15", 6, "45 s"],
-          ["Rotación externa de hombro", "prev", 3, "12", 6, "45 s"],
-          ["Y-T-W en banco", "prev", 3, "8", 6, "60 s"],
-          ["Flexiones con palmada", "gym", 3, "6", 7, "90 s"],
-          ["Estiramiento de gemelo", "flex", 2, "45 s", null, "15 s"],
-        ]},
-        { titulo: "Tracción y bloque", ejercicios: [
-          ["Rutina de movilidad", "mov", 1, "10 min", null, null],
-          ["Calentamiento técnico", "tec", 1, "15 min", 5, null],
-          ["Dominada a un brazo asistida", "trac", 4, "3 por brazo", 9, "3 min"],
-          ["Front lever una pierna", "core", 4, "8 s", 8, "2 min"],
-          ["Boulder a proyecto", "tec", 1, "45 min", 9, null],
-          ["Couch stretch", "flex", 2, "60 s", null, "15 s"],
-        ]},
-        { titulo: "Escalada libre", ejercicios: [
-          ["Indoor u outdoor", "roca", 1, "Libre", null, null, "Día de pegues al proyecto"],
-        ]},
-      ],
+      "nombre": "Fuerza de dedos",
+      "objetivo": "Subir el lastre en suspensiones y apretar bloques duros. Hito: +22 kg en 20 mm y bloques de 7A+.",
+      "dias": [
+        {
+          "titulo": "Lun · Dedos máximos",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Suspensiones máximas 20 mm",
+              "dedos",
+              6,
+              "10 s",
+              9,
+              "3 min",
+              "Medio arqueo, +18 a +22 kg"
+            ],
+            [
+              "Boulder al límite en Kilter 40°",
+              "trac",
+              1,
+              "45 min",
+              9,
+              null,
+              "7A–7A+, 4 min entre pegues"
+            ],
+            [
+              "Dragon flag negativo",
+              "core",
+              3,
+              "5",
+              8,
+              "90 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Resistencia en vía",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Vías de calentamiento",
+              "tec",
+              2,
+              "1 vía",
+              5,
+              "5 min",
+              "Dos grados por debajo de tu máximo"
+            ],
+            [
+              "Vía-descuelgue-vía",
+              "res",
+              3,
+              "2 vías",
+              8,
+              "8 min",
+              "6c+–7a sin descansar entre las dos"
+            ],
+            [
+              "ARCO",
+              "res",
+              1,
+              "20 min",
+              5
+            ],
+            [
+              "Frog pose",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s",
+              "Cadera abierta para pegarte a la pared en desplome"
+            ],
+            [
+              "Couch stretch",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mié · Gimnasio y prevención",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Sentadilla búlgara",
+              "gym",
+              3,
+              "8 por pierna",
+              7,
+              "90 s",
+              "Rodilla estable, sin dolor"
+            ],
+            [
+              "Peso muerto rumano",
+              "gym",
+              3,
+              "8",
+              7,
+              "2 min"
+            ],
+            [
+              "Step-down excéntrico",
+              "prev",
+              3,
+              "10 por pierna",
+              7,
+              "60 s",
+              "Rodilla operada: lento y alineada con el pie"
+            ],
+            [
+              "Nordic curl asistido",
+              "prev",
+              3,
+              "6",
+              7,
+              "90 s",
+              "Isquios, protegen el cruzado"
+            ],
+            [
+              "Press banca o flexiones en anillas",
+              "gym",
+              3,
+              "10",
+              7,
+              "90 s",
+              "Antagonista"
+            ],
+            [
+              "Extensores de muñeca con goma",
+              "prev",
+              3,
+              "15",
+              6,
+              "45 s"
+            ],
+            [
+              "Rotación externa de hombro",
+              "prev",
+              3,
+              "12",
+              6,
+              "45 s"
+            ],
+            [
+              "Face pull",
+              "prev",
+              3,
+              "15",
+              7,
+              "60 s"
+            ],
+            [
+              "Dominadas lastradas",
+              "trac",
+              4,
+              "4",
+              8,
+              "3 min",
+              "+25 a +30 kg"
+            ]
+          ]
+        },
+        {
+          "titulo": "Jue · Roca o bloque técnico",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Roca entre semana",
+              "roca",
+              1,
+              "Libre",
+              null,
+              null,
+              "Pegues al proyecto de 7a+"
+            ],
+            [
+              "Si no vas a roca: muro simétrico 30°",
+              "tec",
+              1,
+              "40 min",
+              8,
+              null,
+              "Problemas de pies y bloqueos"
+            ],
+            [
+              "Front lever una pierna",
+              "core",
+              4,
+              "8 s",
+              8,
+              "2 min"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Descanso",
+          "ejercicios": [
+            [
+              "Descanso total",
+              "flex",
+              1,
+              "Libre",
+              null,
+              null,
+              "Dormir bien y comer bien también es entrenar"
+            ]
+          ]
+        },
+        {
+          "titulo": "Dom · Roca",
+          "ejercicios": [
+            [
+              "Proyecto de 7a+",
+              "roca",
+              1,
+              "4 pegues",
+              9,
+              "30 min"
+            ],
+            [
+              "Volumen",
+              "roca",
+              1,
+              "3 vías",
+              6,
+              null,
+              "6c a vista"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        }
+      ]
     },
-  ],
+    {
+      "nombre": "Fuerza-resistencia",
+      "objetivo": "Aguantar muchos movimientos duros seguidos. Hito: 7a+ encadenado y 7a a vista.",
+      "dias": [
+        {
+          "titulo": "Lun · Dedos y 4×4",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Suspensiones 20 mm lastradas",
+              "dedos",
+              4,
+              "10 s",
+              8,
+              "3 min",
+              "Mantén el lastre del mes pasado"
+            ],
+            [
+              "4×4 en Kilter",
+              "res",
+              4,
+              "4 bloques",
+              8,
+              "4 min",
+              "Bloques de 6B+–6C, sin descanso dentro de la serie"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Intervalos en vía",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Vías de calentamiento",
+              "tec",
+              2,
+              "1 vía",
+              5,
+              "5 min",
+              "Dos grados por debajo de tu máximo"
+            ],
+            [
+              "Intervalos en muro japonés 40°",
+              "res",
+              6,
+              "1 min on / 1 min off",
+              8,
+              "—",
+              "Bloque de 6 series, repetir 2 veces con 8 min"
+            ],
+            [
+              "Vía al límite",
+              "res",
+              3,
+              "1 vía",
+              9,
+              "10 min",
+              "7a–7a+ del roco"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mié · Gimnasio y prevención",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Sentadilla búlgara",
+              "gym",
+              3,
+              "8 por pierna",
+              7,
+              "90 s",
+              "Rodilla estable, sin dolor"
+            ],
+            [
+              "Peso muerto rumano",
+              "gym",
+              3,
+              "8",
+              7,
+              "2 min"
+            ],
+            [
+              "Step-down excéntrico",
+              "prev",
+              3,
+              "10 por pierna",
+              7,
+              "60 s",
+              "Rodilla operada: lento y alineada con el pie"
+            ],
+            [
+              "Nordic curl asistido",
+              "prev",
+              3,
+              "6",
+              7,
+              "90 s",
+              "Isquios, protegen el cruzado"
+            ],
+            [
+              "Press banca o flexiones en anillas",
+              "gym",
+              3,
+              "10",
+              7,
+              "90 s",
+              "Antagonista"
+            ],
+            [
+              "Extensores de muñeca con goma",
+              "prev",
+              3,
+              "15",
+              6,
+              "45 s"
+            ],
+            [
+              "Rotación externa de hombro",
+              "prev",
+              3,
+              "12",
+              6,
+              "45 s"
+            ],
+            [
+              "Face pull",
+              "prev",
+              3,
+              "15",
+              7,
+              "60 s"
+            ],
+            [
+              "Dominadas en 3 posiciones",
+              "trac",
+              4,
+              "3 × 3",
+              8,
+              "3 min",
+              "Abierta, neutra, cerrada"
+            ]
+          ]
+        },
+        {
+          "titulo": "Jue · Roca o circuitos",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Roca entre semana",
+              "roca",
+              1,
+              "Libre",
+              null,
+              null,
+              "Proyecto 7a+ o 7b"
+            ],
+            [
+              "Si no vas a roca: circuito de 30 movimientos",
+              "res",
+              4,
+              "1 circuito",
+              8,
+              "5 min",
+              "Kilter grande o muro de resina 30°"
+            ],
+            [
+              "Toes to bar",
+              "core",
+              3,
+              "8",
+              8,
+              "60 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Descanso",
+          "ejercicios": [
+            [
+              "Descanso total",
+              "flex",
+              1,
+              "Libre",
+              null,
+              null,
+              "Dormir bien y comer bien también es entrenar"
+            ]
+          ]
+        },
+        {
+          "titulo": "Dom · Roca",
+          "ejercicios": [
+            [
+              "Proyecto de 7a+ / 7b",
+              "roca",
+              1,
+              "4 pegues",
+              9,
+              "30 min"
+            ],
+            [
+              "Una vía a vista de 7a",
+              "roca",
+              1,
+              "1 intento",
+              9,
+              null,
+              "Lee la vía 5 min antes"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Rendimiento primavera I",
+      "objetivo": "Convertir la fuerza en encadenes. Hito: 7b encadenado.",
+      "dias": [
+        {
+          "titulo": "Lun · Dedos de mantenimiento",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Suspensiones máximas 20 mm",
+              "dedos",
+              4,
+              "10 s",
+              8,
+              "3 min",
+              "Mantener, no subir"
+            ],
+            [
+              "Boulder al límite",
+              "trac",
+              1,
+              "30 min",
+              9,
+              null,
+              "Calidad, no cantidad"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Resistencia específica",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Vías de calentamiento",
+              "tec",
+              2,
+              "1 vía",
+              5,
+              "5 min",
+              "Dos grados por debajo de tu máximo"
+            ],
+            [
+              "Simular el proyecto",
+              "res",
+              3,
+              "1 circuito",
+              9,
+              "10 min",
+              "Mismo nº de movimientos y estilo que tu proyecto"
+            ],
+            [
+              "Frog pose",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s",
+              "Cadera abierta para pegarte a la pared en desplome"
+            ],
+            [
+              "Couch stretch",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mié · Gimnasio corto y prevención",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Sentadilla búlgara",
+              "gym",
+              2,
+              "8 por pierna",
+              7,
+              "90 s"
+            ],
+            [
+              "Step-down excéntrico",
+              "prev",
+              3,
+              "10 por pierna",
+              7,
+              "60 s",
+              "Rodilla operada: lento y alineada con el pie"
+            ],
+            [
+              "Nordic curl asistido",
+              "prev",
+              3,
+              "6",
+              7,
+              "90 s",
+              "Isquios, protegen el cruzado"
+            ],
+            [
+              "Extensores de muñeca con goma",
+              "prev",
+              3,
+              "15",
+              6,
+              "45 s"
+            ],
+            [
+              "Rotación externa de hombro",
+              "prev",
+              3,
+              "12",
+              6,
+              "45 s"
+            ],
+            [
+              "Face pull",
+              "prev",
+              3,
+              "15",
+              7,
+              "60 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Jue · Roca",
+          "ejercicios": [
+            [
+              "Pegues al proyecto",
+              "roca",
+              1,
+              "3 pegues",
+              9,
+              "40 min",
+              "7b; si cae, elige el siguiente"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Descanso",
+          "ejercicios": [
+            [
+              "Descanso total",
+              "flex",
+              1,
+              "Libre",
+              null,
+              null,
+              "Llega fresco al domingo"
+            ]
+          ]
+        },
+        {
+          "titulo": "Dom · Roca",
+          "ejercicios": [
+            [
+              "Calentar bien en roca",
+              "roca",
+              1,
+              "3 vías",
+              5,
+              null,
+              "Subiendo de grado"
+            ],
+            [
+              "Pegues al proyecto",
+              "roca",
+              1,
+              "3–4 pegues",
+              10,
+              "40 min",
+              "7b; si cae, elige el siguiente"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Rendimiento primavera II",
+      "objetivo": "Último empujón de primavera. Hito: 7b+ y un 7b a vista o al 2º pegue.",
+      "dias": [
+        {
+          "titulo": "Lun · Dedos de mantenimiento",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Suspensiones máximas 20 mm",
+              "dedos",
+              4,
+              "10 s",
+              8,
+              "3 min",
+              "Mantener, no subir"
+            ],
+            [
+              "Boulder al límite",
+              "trac",
+              1,
+              "30 min",
+              9,
+              null,
+              "Calidad, no cantidad"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Resistencia específica",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Vías de calentamiento",
+              "tec",
+              2,
+              "1 vía",
+              5,
+              "5 min",
+              "Dos grados por debajo de tu máximo"
+            ],
+            [
+              "Simular el proyecto",
+              "res",
+              3,
+              "1 circuito",
+              9,
+              "10 min",
+              "Mismo nº de movimientos y estilo que tu proyecto"
+            ],
+            [
+              "Frog pose",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s",
+              "Cadera abierta para pegarte a la pared en desplome"
+            ],
+            [
+              "Couch stretch",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mié · Gimnasio corto y prevención",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Sentadilla búlgara",
+              "gym",
+              2,
+              "8 por pierna",
+              7,
+              "90 s"
+            ],
+            [
+              "Step-down excéntrico",
+              "prev",
+              3,
+              "10 por pierna",
+              7,
+              "60 s",
+              "Rodilla operada: lento y alineada con el pie"
+            ],
+            [
+              "Nordic curl asistido",
+              "prev",
+              3,
+              "6",
+              7,
+              "90 s",
+              "Isquios, protegen el cruzado"
+            ],
+            [
+              "Extensores de muñeca con goma",
+              "prev",
+              3,
+              "15",
+              6,
+              "45 s"
+            ],
+            [
+              "Rotación externa de hombro",
+              "prev",
+              3,
+              "12",
+              6,
+              "45 s"
+            ],
+            [
+              "Face pull",
+              "prev",
+              3,
+              "15",
+              7,
+              "60 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Jue · Roca",
+          "ejercicios": [
+            [
+              "Pegues al proyecto",
+              "roca",
+              1,
+              "3 pegues",
+              9,
+              "40 min",
+              "7b+; en Montanejos si puede ser, para conocer la roca"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Descanso",
+          "ejercicios": [
+            [
+              "Descanso total",
+              "flex",
+              1,
+              "Libre",
+              null,
+              null,
+              "Llega fresco al domingo"
+            ]
+          ]
+        },
+        {
+          "titulo": "Dom · Roca",
+          "ejercicios": [
+            [
+              "Calentar bien en roca",
+              "roca",
+              1,
+              "3 vías",
+              5,
+              null,
+              "Subiendo de grado"
+            ],
+            [
+              "Pegues al proyecto",
+              "roca",
+              1,
+              "3–4 pegues",
+              10,
+              "40 min",
+              "7b+; en Montanejos si puede ser, para conocer la roca"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Recarga y tests",
+      "objetivo": "Bajar intensidad, curar pieles y medir. En la semana 1 (descarga) repite los tests de la web.",
+      "dias": [
+        {
+          "titulo": "Lun · Bloque variado",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Bloques de estilos que odias",
+              "tec",
+              1,
+              "45 min",
+              7,
+              null,
+              "Placa, romos, talones"
+            ],
+            [
+              "Hollow body",
+              "core",
+              3,
+              "40 s",
+              7,
+              "60 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Volumen en vía",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Vías de calentamiento",
+              "tec",
+              2,
+              "1 vía",
+              5,
+              "5 min",
+              "Dos grados por debajo de tu máximo"
+            ],
+            [
+              "Vías a vista",
+              "res",
+              6,
+              "1 vía",
+              7,
+              "5 min",
+              "6c–7a"
+            ],
+            [
+              "Frog pose",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s",
+              "Cadera abierta para pegarte a la pared en desplome"
+            ],
+            [
+              "Couch stretch",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mié · Gimnasio y prevención",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Sentadilla búlgara",
+              "gym",
+              3,
+              "8 por pierna",
+              7,
+              "90 s",
+              "Rodilla estable, sin dolor"
+            ],
+            [
+              "Peso muerto rumano",
+              "gym",
+              3,
+              "8",
+              7,
+              "2 min"
+            ],
+            [
+              "Step-down excéntrico",
+              "prev",
+              3,
+              "10 por pierna",
+              7,
+              "60 s",
+              "Rodilla operada: lento y alineada con el pie"
+            ],
+            [
+              "Nordic curl asistido",
+              "prev",
+              3,
+              "6",
+              7,
+              "90 s",
+              "Isquios, protegen el cruzado"
+            ],
+            [
+              "Press banca o flexiones en anillas",
+              "gym",
+              3,
+              "10",
+              7,
+              "90 s",
+              "Antagonista"
+            ],
+            [
+              "Extensores de muñeca con goma",
+              "prev",
+              3,
+              "15",
+              6,
+              "45 s"
+            ],
+            [
+              "Rotación externa de hombro",
+              "prev",
+              3,
+              "12",
+              6,
+              "45 s"
+            ],
+            [
+              "Face pull",
+              "prev",
+              3,
+              "15",
+              7,
+              "60 s"
+            ],
+            [
+              "Peso muerto",
+              "gym",
+              3,
+              "5",
+              7,
+              "3 min"
+            ]
+          ]
+        },
+        {
+          "titulo": "Jue · Roca o técnica",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Roca entre semana",
+              "roca",
+              1,
+              "Libre",
+              null,
+              null,
+              "Por la mañana temprano, que ya hace calor"
+            ],
+            [
+              "Si no vas a roca: vías de técnica",
+              "tec",
+              5,
+              "1 vía",
+              7,
+              "5 min"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Descanso",
+          "ejercicios": [
+            [
+              "Descanso total",
+              "flex",
+              1,
+              "Libre",
+              null,
+              null,
+              "Dormir bien y comer bien también es entrenar"
+            ]
+          ]
+        },
+        {
+          "titulo": "Dom · Roca",
+          "ejercicios": [
+            [
+              "Volumen y vista",
+              "roca",
+              1,
+              "6 vías",
+              7,
+              null,
+              "Zona de sombra; 6c–7a"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Fuerza máxima II",
+      "objetivo": "Segundo bloque de fuerza, más alto que en febrero. Hito: +26 kg en 20 mm y bloques de 7B.",
+      "dias": [
+        {
+          "titulo": "Lun · Dedos máximos",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Suspensiones máximas 15 mm",
+              "dedos",
+              6,
+              "7 s",
+              9,
+              "3 min"
+            ],
+            [
+              "Boulder al límite en Kilter 45–50°",
+              "trac",
+              1,
+              "45 min",
+              9,
+              null,
+              "7A+–7B"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Resistencia de mantenimiento",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Vías de calentamiento",
+              "tec",
+              2,
+              "1 vía",
+              5,
+              "5 min",
+              "Dos grados por debajo de tu máximo"
+            ],
+            [
+              "Vía-descuelgue-vía",
+              "res",
+              2,
+              "2 vías",
+              8,
+              "8 min",
+              "7a–7a+"
+            ],
+            [
+              "Frog pose",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s",
+              "Cadera abierta para pegarte a la pared en desplome"
+            ],
+            [
+              "Couch stretch",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mié · Gimnasio y prevención",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Sentadilla búlgara",
+              "gym",
+              3,
+              "8 por pierna",
+              7,
+              "90 s",
+              "Rodilla estable, sin dolor"
+            ],
+            [
+              "Peso muerto rumano",
+              "gym",
+              3,
+              "8",
+              7,
+              "2 min"
+            ],
+            [
+              "Step-down excéntrico",
+              "prev",
+              3,
+              "10 por pierna",
+              7,
+              "60 s",
+              "Rodilla operada: lento y alineada con el pie"
+            ],
+            [
+              "Nordic curl asistido",
+              "prev",
+              3,
+              "6",
+              7,
+              "90 s",
+              "Isquios, protegen el cruzado"
+            ],
+            [
+              "Press banca o flexiones en anillas",
+              "gym",
+              3,
+              "10",
+              7,
+              "90 s",
+              "Antagonista"
+            ],
+            [
+              "Extensores de muñeca con goma",
+              "prev",
+              3,
+              "15",
+              6,
+              "45 s"
+            ],
+            [
+              "Rotación externa de hombro",
+              "prev",
+              3,
+              "12",
+              6,
+              "45 s"
+            ],
+            [
+              "Face pull",
+              "prev",
+              3,
+              "15",
+              7,
+              "60 s"
+            ],
+            [
+              "Dominadas lastradas",
+              "trac",
+              5,
+              "3",
+              9,
+              "3 min",
+              "+30 a +35 kg"
+            ]
+          ]
+        },
+        {
+          "titulo": "Jue · Bloque explosivo",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Lances y dinámicos",
+              "tec",
+              5,
+              "3 intentos",
+              8,
+              "3 min"
+            ],
+            [
+              "Dominada a un brazo asistida",
+              "trac",
+              4,
+              "3 por brazo",
+              9,
+              "3 min"
+            ],
+            [
+              "Front lever una pierna",
+              "core",
+              4,
+              "10 s",
+              8,
+              "2 min"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Descanso",
+          "ejercicios": [
+            [
+              "Descanso total",
+              "flex",
+              1,
+              "Libre",
+              null,
+              null,
+              "Dormir bien y comer bien también es entrenar"
+            ]
+          ]
+        },
+        {
+          "titulo": "Dom · Roca",
+          "ejercicios": [
+            [
+              "Bloque o deportiva en sombra",
+              "roca",
+              1,
+              "Libre",
+              null,
+              null,
+              "Pegues cortos y duros; madruga"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Potencia",
+      "objetivo": "Movimientos explosivos para los pasos clave del 8a. Hito: 7B en bloque.",
+      "dias": [
+        {
+          "titulo": "Lun · Campus y dedos",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Campus 1-3-5",
+              "dedos",
+              5,
+              "1 subida",
+              9,
+              "3 min",
+              "Solo sin molestias en dedos"
+            ],
+            [
+              "Suspensiones máximas 15 mm",
+              "dedos",
+              4,
+              "7 s",
+              9,
+              "3 min"
+            ],
+            [
+              "Boulder al límite",
+              "trac",
+              1,
+              "30 min",
+              9
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Fuerza-resistencia",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Vías de calentamiento",
+              "tec",
+              2,
+              "1 vía",
+              5,
+              "5 min",
+              "Dos grados por debajo de tu máximo"
+            ],
+            [
+              "4×4 en Kilter",
+              "res",
+              4,
+              "4 bloques",
+              8,
+              "4 min",
+              "6C–6C+"
+            ],
+            [
+              "Frog pose",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s",
+              "Cadera abierta para pegarte a la pared en desplome"
+            ],
+            [
+              "Couch stretch",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mié · Gimnasio y prevención",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Sentadilla búlgara",
+              "gym",
+              3,
+              "8 por pierna",
+              7,
+              "90 s",
+              "Rodilla estable, sin dolor"
+            ],
+            [
+              "Peso muerto rumano",
+              "gym",
+              3,
+              "8",
+              7,
+              "2 min"
+            ],
+            [
+              "Step-down excéntrico",
+              "prev",
+              3,
+              "10 por pierna",
+              7,
+              "60 s",
+              "Rodilla operada: lento y alineada con el pie"
+            ],
+            [
+              "Nordic curl asistido",
+              "prev",
+              3,
+              "6",
+              7,
+              "90 s",
+              "Isquios, protegen el cruzado"
+            ],
+            [
+              "Press banca o flexiones en anillas",
+              "gym",
+              3,
+              "10",
+              7,
+              "90 s",
+              "Antagonista"
+            ],
+            [
+              "Extensores de muñeca con goma",
+              "prev",
+              3,
+              "15",
+              6,
+              "45 s"
+            ],
+            [
+              "Rotación externa de hombro",
+              "prev",
+              3,
+              "12",
+              6,
+              "45 s"
+            ],
+            [
+              "Face pull",
+              "prev",
+              3,
+              "15",
+              7,
+              "60 s"
+            ],
+            [
+              "Saltos al cajón bajos",
+              "gym",
+              3,
+              "5",
+              7,
+              "90 s",
+              "Aterriza suave, cuida la rodilla"
+            ]
+          ]
+        },
+        {
+          "titulo": "Jue · Bloque al límite",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Proyecto de bloque",
+              "trac",
+              1,
+              "45 min",
+              10,
+              null,
+              "Kilter o muro japonés"
+            ],
+            [
+              "Dragon flag",
+              "core",
+              3,
+              "5",
+              8,
+              "90 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Descanso",
+          "ejercicios": [
+            [
+              "Descanso total",
+              "flex",
+              1,
+              "Libre",
+              null,
+              null,
+              "Dormir bien y comer bien también es entrenar"
+            ]
+          ]
+        },
+        {
+          "titulo": "Dom · Roca",
+          "ejercicios": [
+            [
+              "Roca en sombra",
+              "roca",
+              1,
+              "Libre",
+              null,
+              null,
+              "Si hace mucho calor, cámbialo por sesión de vías en el roco"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Resistencia de base II",
+      "objetivo": "Volver a llenar el depósito aeróbico antes del otoño. Hito: 30 min de ARCO sin bombearte.",
+      "dias": [
+        {
+          "titulo": "Lun · Dedos y bloque",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Suspensiones 20 mm lastradas",
+              "dedos",
+              4,
+              "10 s",
+              8,
+              "3 min",
+              "Mantener lastre"
+            ],
+            [
+              "Boulder a proyecto",
+              "tec",
+              1,
+              "30 min",
+              8
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · ARCO y vías",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Vías de calentamiento",
+              "tec",
+              2,
+              "1 vía",
+              5,
+              "5 min",
+              "Dos grados por debajo de tu máximo"
+            ],
+            [
+              "ARCO en muro japonés 40°",
+              "res",
+              2,
+              "20 min",
+              5,
+              "8 min",
+              "Presas buenas, movimiento continuo"
+            ],
+            [
+              "Vías de 7a seguidas",
+              "res",
+              3,
+              "1 vía",
+              8,
+              "5 min"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mié · Gimnasio y prevención",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Sentadilla búlgara",
+              "gym",
+              3,
+              "8 por pierna",
+              7,
+              "90 s",
+              "Rodilla estable, sin dolor"
+            ],
+            [
+              "Peso muerto rumano",
+              "gym",
+              3,
+              "8",
+              7,
+              "2 min"
+            ],
+            [
+              "Step-down excéntrico",
+              "prev",
+              3,
+              "10 por pierna",
+              7,
+              "60 s",
+              "Rodilla operada: lento y alineada con el pie"
+            ],
+            [
+              "Nordic curl asistido",
+              "prev",
+              3,
+              "6",
+              7,
+              "90 s",
+              "Isquios, protegen el cruzado"
+            ],
+            [
+              "Press banca o flexiones en anillas",
+              "gym",
+              3,
+              "10",
+              7,
+              "90 s",
+              "Antagonista"
+            ],
+            [
+              "Extensores de muñeca con goma",
+              "prev",
+              3,
+              "15",
+              6,
+              "45 s"
+            ],
+            [
+              "Rotación externa de hombro",
+              "prev",
+              3,
+              "12",
+              6,
+              "45 s"
+            ],
+            [
+              "Face pull",
+              "prev",
+              3,
+              "15",
+              7,
+              "60 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Jue · Roca o intervalos",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Roca entre semana",
+              "roca",
+              1,
+              "Libre",
+              null,
+              null,
+              "Volumen en 7a–7b"
+            ],
+            [
+              "Si no vas a roca: intervalos en vía",
+              "res",
+              6,
+              "1 min on / 1 min off",
+              8,
+              "—"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Descanso",
+          "ejercicios": [
+            [
+              "Descanso total",
+              "flex",
+              1,
+              "Libre",
+              null,
+              null,
+              "Dormir bien y comer bien también es entrenar"
+            ]
+          ]
+        },
+        {
+          "titulo": "Dom · Roca",
+          "ejercicios": [
+            [
+              "Volumen alto",
+              "roca",
+              1,
+              "8 vías",
+              7,
+              null,
+              "6c–7b; cuantos más metros, mejor"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Resistencia Cova Negra",
+      "objetivo": "Entrenar el estilo del 8a: desplome largo y continuo. Elige ya la vía y trabájala por secciones. Hito: 7c encadenado. Semana 1: tests.",
+      "dias": [
+        {
+          "titulo": "Lun · Dedos y potencia",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Suspensiones máximas 20 mm",
+              "dedos",
+              4,
+              "10 s",
+              9,
+              "3 min"
+            ],
+            [
+              "Bloques del paso clave",
+              "trac",
+              1,
+              "30 min",
+              9,
+              null,
+              "Copia en Kilter los movimientos más duros del 8a"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Circuitos largos en desplome",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Vías de calentamiento",
+              "tec",
+              2,
+              "1 vía",
+              5,
+              "5 min",
+              "Dos grados por debajo de tu máximo"
+            ],
+            [
+              "Circuito de 40–60 movimientos",
+              "res",
+              4,
+              "1 circuito",
+              9,
+              "8 min",
+              "Muro japonés 40° o Kilter grande; mismo largo que el 8a"
+            ],
+            [
+              "Recuperar colgado de buenas presas",
+              "res",
+              3,
+              "Sacudir 1 min",
+              7,
+              "2 min",
+              "Practica los reposos"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mié · Gimnasio corto y prevención",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Dominadas lastradas",
+              "trac",
+              3,
+              "4",
+              8,
+              "3 min"
+            ],
+            [
+              "Step-down excéntrico",
+              "prev",
+              3,
+              "10 por pierna",
+              7,
+              "60 s",
+              "Rodilla operada: lento y alineada con el pie"
+            ],
+            [
+              "Nordic curl asistido",
+              "prev",
+              3,
+              "6",
+              7,
+              "90 s",
+              "Isquios, protegen el cruzado"
+            ],
+            [
+              "Extensores de muñeca con goma",
+              "prev",
+              3,
+              "15",
+              6,
+              "45 s"
+            ],
+            [
+              "Rotación externa de hombro",
+              "prev",
+              3,
+              "12",
+              6,
+              "45 s"
+            ],
+            [
+              "Face pull",
+              "prev",
+              3,
+              "15",
+              7,
+              "60 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Jue · Roca: Montanejos",
+          "ejercicios": [
+            [
+              "Proyecto de 7c",
+              "roca",
+              1,
+              "3 pegues",
+              9,
+              "40 min"
+            ],
+            [
+              "Secciones del 8a",
+              "roca",
+              1,
+              "Libre",
+              9,
+              null,
+              "Chapa la vía y trabaja secuencias y reposos"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Descanso",
+          "ejercicios": [
+            [
+              "Descanso total",
+              "flex",
+              1,
+              "Libre",
+              null,
+              null,
+              "Dormir bien y comer bien también es entrenar"
+            ]
+          ]
+        },
+        {
+          "titulo": "Dom · Roca: Montanejos",
+          "ejercicios": [
+            [
+              "Proyecto de 7c / 7c+",
+              "roca",
+              1,
+              "4 pegues",
+              10,
+              "40 min"
+            ],
+            [
+              "Secciones del 8a",
+              "roca",
+              1,
+              "Libre",
+              9,
+              null,
+              "Une tramos: de reposo a reposo"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Rendimiento otoño I",
+      "objetivo": "Encadenar el 7c+ y llegar a hacer el 8a con un solo descuelgue. Hito: 7c+.",
+      "dias": [
+        {
+          "titulo": "Lun · Dedos de mantenimiento",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Suspensiones máximas 20 mm",
+              "dedos",
+              3,
+              "10 s",
+              8,
+              "3 min",
+              "Mantener, sin fatiga"
+            ],
+            [
+              "Bloques del paso clave",
+              "trac",
+              1,
+              "25 min",
+              9
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Resistencia específica",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Vías de calentamiento",
+              "tec",
+              2,
+              "1 vía",
+              5,
+              "5 min",
+              "Dos grados por debajo de tu máximo"
+            ],
+            [
+              "Circuito largo en desplome",
+              "res",
+              3,
+              "1 circuito",
+              9,
+              "10 min",
+              "Imitar la vía"
+            ],
+            [
+              "Frog pose",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s",
+              "Cadera abierta para pegarte a la pared en desplome"
+            ],
+            [
+              "Couch stretch",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mié · Prevención y descanso activo",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Step-down excéntrico",
+              "prev",
+              3,
+              "10 por pierna",
+              7,
+              "60 s",
+              "Rodilla operada: lento y alineada con el pie"
+            ],
+            [
+              "Nordic curl asistido",
+              "prev",
+              3,
+              "6",
+              7,
+              "90 s",
+              "Isquios, protegen el cruzado"
+            ],
+            [
+              "Extensores de muñeca con goma",
+              "prev",
+              3,
+              "15",
+              6,
+              "45 s"
+            ],
+            [
+              "Rotación externa de hombro",
+              "prev",
+              3,
+              "12",
+              6,
+              "45 s"
+            ],
+            [
+              "Face pull",
+              "prev",
+              3,
+              "15",
+              7,
+              "60 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Jue · Roca: Montanejos",
+          "ejercicios": [
+            [
+              "Pegues al 8a",
+              "roca",
+              1,
+              "2–3 pegues",
+              10,
+              "45 min",
+              "Pegues desde el suelo; si caes, sigue trabajando lo que falta"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Descanso",
+          "ejercicios": [
+            [
+              "Descanso total",
+              "flex",
+              1,
+              "Libre",
+              null,
+              null,
+              "Llega fresco al domingo"
+            ]
+          ]
+        },
+        {
+          "titulo": "Dom · Roca: Montanejos",
+          "ejercicios": [
+            [
+              "Calentar bien",
+              "roca",
+              1,
+              "3 vías",
+              5
+            ],
+            [
+              "Pegues al 8a",
+              "roca",
+              1,
+              "3 pegues",
+              10,
+              "45 min",
+              "Pegues desde el suelo; si caes, sigue trabajando lo que falta"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Rendimiento otoño II",
+      "objetivo": "Ventana principal para encadenar el 8a en Cova Negra.",
+      "dias": [
+        {
+          "titulo": "Lun · Dedos de mantenimiento",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Suspensiones máximas 20 mm",
+              "dedos",
+              3,
+              "10 s",
+              8,
+              "3 min",
+              "Mantener, sin fatiga"
+            ],
+            [
+              "Bloques del paso clave",
+              "trac",
+              1,
+              "25 min",
+              9
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Resistencia específica",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Vías de calentamiento",
+              "tec",
+              2,
+              "1 vía",
+              5,
+              "5 min",
+              "Dos grados por debajo de tu máximo"
+            ],
+            [
+              "Circuito largo en desplome",
+              "res",
+              3,
+              "1 circuito",
+              9,
+              "10 min",
+              "Imitar la vía"
+            ],
+            [
+              "Frog pose",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s",
+              "Cadera abierta para pegarte a la pared en desplome"
+            ],
+            [
+              "Couch stretch",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mié · Prevención y descanso activo",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Step-down excéntrico",
+              "prev",
+              3,
+              "10 por pierna",
+              7,
+              "60 s",
+              "Rodilla operada: lento y alineada con el pie"
+            ],
+            [
+              "Nordic curl asistido",
+              "prev",
+              3,
+              "6",
+              7,
+              "90 s",
+              "Isquios, protegen el cruzado"
+            ],
+            [
+              "Extensores de muñeca con goma",
+              "prev",
+              3,
+              "15",
+              6,
+              "45 s"
+            ],
+            [
+              "Rotación externa de hombro",
+              "prev",
+              3,
+              "12",
+              6,
+              "45 s"
+            ],
+            [
+              "Face pull",
+              "prev",
+              3,
+              "15",
+              7,
+              "60 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Jue · Roca: Montanejos",
+          "ejercicios": [
+            [
+              "Pegues al 8a",
+              "roca",
+              1,
+              "2–3 pegues",
+              10,
+              "45 min",
+              "Ir a por el encadene. Si no sale, apunta en qué paso caes"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Descanso",
+          "ejercicios": [
+            [
+              "Descanso total",
+              "flex",
+              1,
+              "Libre",
+              null,
+              null,
+              "Llega fresco al domingo"
+            ]
+          ]
+        },
+        {
+          "titulo": "Dom · Roca: Montanejos",
+          "ejercicios": [
+            [
+              "Calentar bien",
+              "roca",
+              1,
+              "3 vías",
+              5
+            ],
+            [
+              "Pegues al 8a",
+              "roca",
+              1,
+              "3 pegues",
+              10,
+              "45 min",
+              "Ir a por el encadene. Si no sale, apunta en qué paso caes"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "nombre": "Últimos pegues y transición",
+      "objetivo": "Últimas oportunidades en el 8a. En la semana 4, descanso y repaso del año.",
+      "dias": [
+        {
+          "titulo": "Lun · Dedos de mantenimiento",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Calentamiento progresivo",
+              "tec",
+              1,
+              "20 min",
+              5,
+              null,
+              "Suspensiones suaves y bloques fáciles subiendo de grado"
+            ],
+            [
+              "Suspensiones máximas 20 mm",
+              "dedos",
+              3,
+              "10 s",
+              8,
+              "3 min",
+              "Mantener, sin fatiga"
+            ],
+            [
+              "Bloques del paso clave",
+              "trac",
+              1,
+              "25 min",
+              9
+            ]
+          ]
+        },
+        {
+          "titulo": "Mar · Resistencia específica",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Vías de calentamiento",
+              "tec",
+              2,
+              "1 vía",
+              5,
+              "5 min",
+              "Dos grados por debajo de tu máximo"
+            ],
+            [
+              "Circuito largo en desplome",
+              "res",
+              3,
+              "1 circuito",
+              9,
+              "10 min",
+              "Imitar la vía"
+            ],
+            [
+              "Frog pose",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s",
+              "Cadera abierta para pegarte a la pared en desplome"
+            ],
+            [
+              "Couch stretch",
+              "flex",
+              2,
+              "60 s",
+              null,
+              "15 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Mié · Prevención y descanso activo",
+          "ejercicios": [
+            [
+              "Rutina de movilidad",
+              "mov",
+              1,
+              "10 min",
+              null,
+              null,
+              "Hombros, muñecas y cadera"
+            ],
+            [
+              "Step-down excéntrico",
+              "prev",
+              3,
+              "10 por pierna",
+              7,
+              "60 s",
+              "Rodilla operada: lento y alineada con el pie"
+            ],
+            [
+              "Nordic curl asistido",
+              "prev",
+              3,
+              "6",
+              7,
+              "90 s",
+              "Isquios, protegen el cruzado"
+            ],
+            [
+              "Extensores de muñeca con goma",
+              "prev",
+              3,
+              "15",
+              6,
+              "45 s"
+            ],
+            [
+              "Rotación externa de hombro",
+              "prev",
+              3,
+              "12",
+              6,
+              "45 s"
+            ],
+            [
+              "Face pull",
+              "prev",
+              3,
+              "15",
+              7,
+              "60 s"
+            ]
+          ]
+        },
+        {
+          "titulo": "Jue · Roca: Montanejos",
+          "ejercicios": [
+            [
+              "Pegues al 8a",
+              "roca",
+              1,
+              "2–3 pegues",
+              10,
+              "45 min",
+              "Últimos pegues antes de las fiestas"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        },
+        {
+          "titulo": "Vie · Descanso",
+          "ejercicios": [
+            [
+              "Descanso total",
+              "flex",
+              1,
+              "Libre",
+              null,
+              null,
+              "Llega fresco al domingo"
+            ]
+          ]
+        },
+        {
+          "titulo": "Dom · Roca: Montanejos",
+          "ejercicios": [
+            [
+              "Calentar bien",
+              "roca",
+              1,
+              "3 vías",
+              5
+            ],
+            [
+              "Pegues al 8a",
+              "roca",
+              1,
+              "3 pegues",
+              10,
+              "45 min",
+              "Últimos pegues antes de las fiestas"
+            ],
+            [
+              "Anotar la jornada",
+              "tec",
+              1,
+              "5 min",
+              null,
+              null,
+              "Qué vías, qué pegues y qué te ha hecho caer"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
 };

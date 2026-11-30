@@ -110,7 +110,8 @@
         const n = mi * 4 + k;
         const from = new Date(start.getTime() + n * 7 * DAY);
         const to = new Date(from.getTime() + 6 * DAY);
-        weeks.push({ n, mi, k, meso: m, rest: k === 0, from, to, load: k === 0 ? 0.22 + mi * 0.06 : 0.45 + k * 0.13 + mi * 0.06 });
+        const f = (mi / Math.max(1, plan.mesociclos.length - 1)) * 0.12; // la carga sube un poco a lo largo de la temporada, sin salirse del gráfico
+        weeks.push({ n, mi, k, meso: m, rest: k === 0, from, to, load: k === 0 ? 0.22 + f : 0.45 + k * 0.13 + f });
       }
     });
     totalWeeks = weeks.length;
@@ -180,6 +181,8 @@
     const box = $("#weeks");
     box.innerHTML = "";
     box.style.gridTemplateColumns = `repeat(${totalWeeks}, 1fr)`;
+    $("#season-track").style.setProperty("--nw", totalWeeks);
+    $("#h-temporada").textContent = `Las ${totalWeeks} semanas`;
     const pts = weeks.map((w, i) => [((i + 0.5) / totalWeeks) * 1200, 100 - w.load * 100]);
     let d = pts.length ? `M0 ${100 - 0.12 * 100} L ${pts[0][0]} ${pts[0][1]}` : "";
     for (let i = 1; i < pts.length; i++) {
@@ -224,6 +227,9 @@
       b.setAttribute("aria-selected", on);
       b.tabIndex = on ? 0 : -1;
     });
+    // centra la semana elegida si la temporada no cabe en pantalla
+    const sc = $("#season-scroll"), sel = $(`.wk[data-week="${selWeek}"]`);
+    if (sc && sel && sc.scrollWidth > sc.clientWidth) sc.scrollLeft = sel.offsetLeft - sc.clientWidth / 2 + sel.offsetWidth / 2;
   }
 
   /* ---------- semana ---------- */

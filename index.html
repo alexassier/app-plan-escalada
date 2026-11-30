@@ -64,17 +64,21 @@
         <div class="notice" id="notice-plan" role="status" hidden></div>
         <div class="season">
           <div class="season__head">
-            <h2 id="h-temporada">Las 12 semanas</h2>
+            <h2 id="h-temporada">La temporada</h2>
             <ul class="legend" aria-label="Leyenda">
               <li><span class="legend__dot legend__dot--rest"></span>Descarga</li>
               <li><span class="legend__dot legend__dot--load"></span>Carga</li>
             </ul>
           </div>
-          <div class="topo" id="topo">
-            <svg class="topo__rope" viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true"><path id="rope" d=""/></svg>
-            <div class="topo__weeks" id="weeks" role="listbox" aria-label="Elige semana"></div>
+          <div class="season__scroll" id="season-scroll">
+            <div class="season__track" id="season-track">
+              <div class="topo" id="topo">
+                <svg class="topo__rope" viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true"><path id="rope" d=""/></svg>
+                <div class="topo__weeks" id="weeks" role="listbox" aria-label="Elige semana"></div>
+              </div>
+              <div class="mesos" id="mesos"></div>
+            </div>
           </div>
-          <div class="mesos" id="mesos"></div>
         </div>
       </div>
 

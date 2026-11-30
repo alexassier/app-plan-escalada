@@ -132,6 +132,9 @@ main { padding: 20px 0 calc(56px + env(safe-area-inset-bottom)); }
 .legend__dot--rest { background: var(--rest-bg); border-color: var(--rest); }
 .legend__dot--load { background: var(--load-fill); border-color: var(--load); }
 
+/* con muchas semanas la temporada se desliza en horizontal */
+.season__scroll { overflow-x: auto; scrollbar-width: thin; scroll-behavior: smooth; }
+.season__track { min-width: calc(var(--nw, 12) * 38px); }
 .topo { position: relative; height: 150px; }
 .topo__rope {
   position: absolute;

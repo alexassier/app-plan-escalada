@@ -2,7 +2,7 @@
    Sirve lo guardado al instante y lo actualiza en segundo plano:
    los cambios subidos a GitHub se ven en la siguiente apertura.
    Si cambias la lista de archivos, sube el número de VERSION. */
-const VERSION = "escalada-v2";
+const VERSION = "escalada-v3";
 const SHELL = [
   "./",
   "index.html",
